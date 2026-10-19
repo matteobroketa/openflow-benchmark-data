@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python tools/check_benchmark_data_policy.py --staged --references-only

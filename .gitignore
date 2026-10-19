@@ -1,4 +1,8 @@
-*.fcs
+*.[fF][cC][sS]
 *.zip
+*.tar
+*.tar.gz
+*.tgz
 inventory.json
 metadata-review.json
+benchmark-cache/

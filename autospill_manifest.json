@@ -4,7 +4,7 @@
   "repository": "matteobroketa/openflow-benchmark-data",
   "release": "autospill-references-v1",
   "status": "ready",
-  "reason": "Only published reference matrices acquired. Raw MM1/MM2/MM3, fcs_control.csv and exact machine-readable gates remain unavailable because FlowRepository TLS certificate validation fails (2026-10-19). Real-data benchmarks are unverified; no raw-data release exists.",
+  "reason": "Original measurements are resolved on demand through the FlowRepository accession API. Live TLS validation failed on 2026-10-19; no original raw FCS data acquired. Published reference matrices remain unchanged.",
   "autospill": {
     "version": "0.2.0",
     "repository": "https://github.com/carlosproca/autospill",
@@ -16,21 +16,27 @@
       "url": "https://flowrepository.org/id/FR-FCM-Z2SS",
       "role": "single-stain controls for MM1 and MM2",
       "acquired": false,
-      "redistribution": "unverified"
+      "api": "https://flowrepository.org/list/FR-FCM-Z2SS",
+      "authoritativeHashes": "not yet retrieved; API supplies MD5 where available; no independently verified SHA-256 claimed",
+      "apiClient": "Use FLOWREPOSITORY_CLIENT_ID only after registration with FlowRepository administrators; otherwise discover individual links from the public accession page."
     },
     "MM2": {
       "accession": "FR-FCM-Z2SW",
       "url": "https://flowrepository.org/id/FR-FCM-Z2SW",
       "role": "experimental samples; controls are MM1",
       "acquired": false,
-      "redistribution": "unverified"
+      "api": "https://flowrepository.org/list/FR-FCM-Z2SW",
+      "authoritativeHashes": "not yet retrieved; API supplies MD5 where available; no independently verified SHA-256 claimed",
+      "apiClient": "Use FLOWREPOSITORY_CLIENT_ID only after registration with FlowRepository administrators; otherwise discover individual links from the public accession page."
     },
     "MM3": {
       "accession": "FR-FCM-Z2SJ",
       "url": "https://flowrepository.org/id/FR-FCM-Z2SJ",
       "role": "independent biological challenge; requires its own compatible controls",
       "acquired": false,
-      "redistribution": "unverified"
+      "api": "https://flowrepository.org/list/FR-FCM-Z2SJ",
+      "authoritativeHashes": "not yet retrieved; API supplies MD5 where available; no independently verified SHA-256 claimed",
+      "apiClient": "Use FLOWREPOSITORY_CLIENT_ID only after registration with FlowRepository administrators; otherwise discover individual links from the public accession page."
     },
     "matrices": {
       "doi": "10.17632/mtdww9hd3m.1",
@@ -163,17 +169,78 @@
     "autospill-mm1-matrix": {
       "dataset": "MM1",
       "controls": "MM1",
-      "definition": null
+      "definition": {
+        "controlSource": "MM1",
+        "sampleSource": "MM1",
+        "inputDomain": "raw",
+        "rawEvidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8129071/ (Data availability: original raw datasets); inspect original FCS metadata before biological interpretation",
+        "publishedMatrices": [
+          {
+            "label": "published-traditional",
+            "sourceFile": "references/Fig 6A Traditional.mtx",
+            "axisEvidence": "Original MTX named primary/detector axes; exact FCS detector correspondence required"
+          },
+          {
+            "label": "published-autospill",
+            "sourceFile": "references/Fig 6A AutoSpill.mtx",
+            "axisEvidence": "Original MTX named primary/detector axes; exact FCS detector correspondence required"
+          }
+        ]
+      },
+      "requires": [
+        "MM1"
+      ]
     },
     "autospill-mm2-compensation": {
       "dataset": "MM2",
       "controls": "MM1",
-      "definition": null
+      "definition": {
+        "controlSource": "MM1",
+        "sampleSource": "MM2",
+        "inputDomain": "raw",
+        "rawEvidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8129071/ (Data availability: original raw datasets); inspect original FCS metadata before biological interpretation",
+        "publishedMatrices": [
+          {
+            "label": "published-traditional",
+            "sourceFile": "references/Fig 6A Traditional.mtx",
+            "axisEvidence": "Original MTX named primary/detector axes; exact FCS detector correspondence required"
+          },
+          {
+            "label": "published-autospill",
+            "sourceFile": "references/Fig 6A AutoSpill.mtx",
+            "axisEvidence": "Original MTX named primary/detector axes; exact FCS detector correspondence required"
+          }
+        ]
+      },
+      "requires": [
+        "MM1",
+        "MM2"
+      ]
     },
     "autospill-mm3-population": {
       "dataset": "MM3",
       "controls": "MM3",
-      "definition": null
+      "definition": {
+        "controlSource": "MM3",
+        "sampleSource": "MM3",
+        "inputDomain": "raw",
+        "rawEvidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8129071/ (Data availability: original raw datasets); inspect original FCS metadata before biological interpretation",
+        "publishedMatrices": [
+          {
+            "label": "published-traditional",
+            "sourceFile": "references/Fig 6B,C Traditional.mtx",
+            "axisEvidence": "Original MTX named primary/detector axes; exact FCS detector correspondence required"
+          },
+          {
+            "label": "published-autospill",
+            "sourceFile": "references/Fig 6B,C AutoSpill.mtx",
+            "axisEvidence": "Original MTX named primary/detector axes; exact FCS detector correspondence required"
+          }
+        ]
+      },
+      "requires": [
+        "MM3"
+      ]
     }
   },
   "referenceMatrices": [
@@ -185,5 +252,9 @@
     "references/Fig 6D Traditional.mtx",
     "references/Fig 6E AutoSpill.mtx",
     "references/Fig 6E Traditional.mtx"
-  ]
+  ],
+  "policy": {
+    "rawFcs": "authoritative-direct-download-only; no Git commits, GitHub Release assets, mirrors or redistribution",
+    "referenceAssets": "published lightweight matrices only"
+  }
 }
