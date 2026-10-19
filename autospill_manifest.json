@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "version": "autospill-references-v1",
+  "repository": "matteobroketa/openflow-benchmark-data",
+  "release": "autospill-references-v1",
+  "status": "ready",
+  "reason": "Only published reference matrices acquired. Raw MM1/MM2/MM3, fcs_control.csv and exact machine-readable gates remain unavailable because FlowRepository TLS certificate validation fails (2026-10-19). Real-data benchmarks are unverified; no raw-data release exists.",
+  "autospill": {
+    "version": "0.2.0",
+    "repository": "https://github.com/carlosproca/autospill",
+    "commit": "1e60e86337b297f1dd9ffec6701d8010dd06175b"
+  },
+  "sources": {
+    "MM1": {
+      "accession": "FR-FCM-Z2SS",
+      "url": "https://flowrepository.org/id/FR-FCM-Z2SS",
+      "role": "single-stain controls for MM1 and MM2",
+      "acquired": false,
+      "redistribution": "unverified"
+    },
+    "MM2": {
+      "accession": "FR-FCM-Z2SW",
+      "url": "https://flowrepository.org/id/FR-FCM-Z2SW",
+      "role": "experimental samples; controls are MM1",
+      "acquired": false,
+      "redistribution": "unverified"
+    },
+    "MM3": {
+      "accession": "FR-FCM-Z2SJ",
+      "url": "https://flowrepository.org/id/FR-FCM-Z2SJ",
+      "role": "independent biological challenge; requires its own compatible controls",
+      "acquired": false,
+      "redistribution": "unverified"
+    },
+    "matrices": {
+      "doi": "10.17632/mtdww9hd3m.1",
+      "url": "https://data.mendeley.com/datasets/mtdww9hd3m/1",
+      "acquired": true,
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://api.datacite.org/dois/10.17632/mtdww9hd3m.1",
+      "inventoryUrl": "https://data.mendeley.com/public-api/datasets/mtdww9hd3m/files?folder_id=root&version=1"
+    },
+    "paper": {
+      "doi": "10.1038/s41467-021-23126-8",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8129071/"
+    }
+  },
+  "artifacts": [
+    {
+      "name": "autospill-reference-matrices.zip",
+      "files": [
+        {
+          "path": "references/Fig 6A AutoSpill.mtx",
+          "originalFilename": "Fig 6A AutoSpill.mtx",
+          "bytes": 83236,
+          "sha256": "1dd978df48117e4ade06043be4df470669040d5c830f0b1762260dbe1ef240fd",
+          "source": "10.17632/mtdww9hd3m.1",
+          "sourceUrl": "https://data.mendeley.com/public-files/datasets/mtdww9hd3m/files/93280364-86c2-4080-b2a3-430802ef0ca6/file_downloaded",
+          "role": "published reference matrix",
+          "redistributionEvidence": "https://api.datacite.org/dois/10.17632/mtdww9hd3m.1",
+          "license": "CC-BY-4.0",
+          "sensitiveMetadataReviewed": true,
+          "metadataReview": "FlowJo matrix/SSM XML only: detector identifiers, matrix names, numeric coefficients and software versions; no patient/donor/contact/path values found."
+        },
+        {
+          "path": "references/Fig 6A Traditional.mtx",
+          "originalFilename": "Fig 6A Traditional.mtx",
+          "bytes": 126733,
+          "sha256": "6121aab707c6da508031026ffce162276729cc1d4af6f102096ef4ea6bee2f7c",
+          "source": "10.17632/mtdww9hd3m.1",
+          "sourceUrl": "https://data.mendeley.com/public-files/datasets/mtdww9hd3m/files/cb238711-67b8-44a3-bd79-9633dc7ac3c1/file_downloaded",
+          "role": "published reference matrix",
+          "redistributionEvidence": "https://api.datacite.org/dois/10.17632/mtdww9hd3m.1",
+          "license": "CC-BY-4.0",
+          "sensitiveMetadataReviewed": true,
+          "metadataReview": "FlowJo matrix/SSM XML only: detector identifiers, matrix names, numeric coefficients and software versions; no patient/donor/contact/path values found."
+        },
+        {
+          "path": "references/Fig 6B,C AutoSpill.mtx",
+          "originalFilename": "Fig 6B,C AutoSpill.mtx",
+          "bytes": 52456,
+          "sha256": "b83342967536d207ef77f38c0c8cdfe5315e69d0917b8f1370c7f5718392e4a4",
+          "source": "10.17632/mtdww9hd3m.1",
+          "sourceUrl": "https://data.mendeley.com/public-files/datasets/mtdww9hd3m/files/44bc560c-d892-4cac-9293-8536d3902ccf/file_downloaded",
+          "role": "published reference matrix",
+          "redistributionEvidence": "https://api.datacite.org/dois/10.17632/mtdww9hd3m.1",
+          "license": "CC-BY-4.0",
+          "sensitiveMetadataReviewed": true,
+          "metadataReview": "FlowJo matrix/SSM XML only: detector identifiers, matrix names, numeric coefficients and software versions; no patient/donor/contact/path values found."
+        },
+        {
+          "path": "references/Fig 6B,C Traditional.mtx",
+          "originalFilename": "Fig 6B,C Traditional.mtx",
+          "bytes": 53273,
+          "sha256": "73d3d08ba478f4699ee19dd24c91bf8c93d3ab4ff48c7f2b88148f1b01acd7de",
+          "source": "10.17632/mtdww9hd3m.1",
+          "sourceUrl": "https://data.mendeley.com/public-files/datasets/mtdww9hd3m/files/d8287e27-a996-4afd-84c3-3861c447bbfb/file_downloaded",
+          "role": "published reference matrix",
+          "redistributionEvidence": "https://api.datacite.org/dois/10.17632/mtdww9hd3m.1",
+          "license": "CC-BY-4.0",
+          "sensitiveMetadataReviewed": true,
+          "metadataReview": "FlowJo matrix/SSM XML only: detector identifiers, matrix names, numeric coefficients and software versions; no patient/donor/contact/path values found."
+        },
+        {
+          "path": "references/Fig 6D AutoSpill.mtx",
+          "originalFilename": "Fig 6D AutoSpill.mtx",
+          "bytes": 7281,
+          "sha256": "149533128f2c1c25778acb606c9094a83a7f4d64ea6f2697ec20737150e06e60",
+          "source": "10.17632/mtdww9hd3m.1",
+          "sourceUrl": "https://data.mendeley.com/public-files/datasets/mtdww9hd3m/files/6bdbfaf6-4181-4ebc-af42-4666d11f9d55/file_downloaded",
+          "role": "published reference matrix",
+          "redistributionEvidence": "https://api.datacite.org/dois/10.17632/mtdww9hd3m.1",
+          "license": "CC-BY-4.0",
+          "sensitiveMetadataReviewed": true,
+          "metadataReview": "FlowJo matrix/SSM XML only: detector identifiers, matrix names, numeric coefficients and software versions; no patient/donor/contact/path values found."
+        },
+        {
+          "path": "references/Fig 6D Traditional.mtx",
+          "originalFilename": "Fig 6D Traditional.mtx",
+          "bytes": 5440,
+          "sha256": "c26e5dacf7bbe557951ebd9f69b5c91b33b5904f5a8e67013a39bb3bee3d1ac7",
+          "source": "10.17632/mtdww9hd3m.1",
+          "sourceUrl": "https://data.mendeley.com/public-files/datasets/mtdww9hd3m/files/60b790ab-886f-4166-8986-04860384e3ad/file_downloaded",
+          "role": "published reference matrix",
+          "redistributionEvidence": "https://api.datacite.org/dois/10.17632/mtdww9hd3m.1",
+          "license": "CC-BY-4.0",
+          "sensitiveMetadataReviewed": true,
+          "metadataReview": "FlowJo matrix/SSM XML only: detector identifiers, matrix names, numeric coefficients and software versions; no patient/donor/contact/path values found."
+        },
+        {
+          "path": "references/Fig 6E AutoSpill.mtx",
+          "originalFilename": "Fig 6E AutoSpill.mtx",
+          "bytes": 5392,
+          "sha256": "b59b9580e0bab84f6a4847865c32427122e79e0b8937bfc45b24edeb72a1b149",
+          "source": "10.17632/mtdww9hd3m.1",
+          "sourceUrl": "https://data.mendeley.com/public-files/datasets/mtdww9hd3m/files/02e9c510-95a1-4a75-9156-2b547a284e0b/file_downloaded",
+          "role": "published reference matrix",
+          "redistributionEvidence": "https://api.datacite.org/dois/10.17632/mtdww9hd3m.1",
+          "license": "CC-BY-4.0",
+          "sensitiveMetadataReviewed": true,
+          "metadataReview": "FlowJo matrix/SSM XML only: detector identifiers, matrix names, numeric coefficients and software versions; no patient/donor/contact/path values found."
+        },
+        {
+          "path": "references/Fig 6E Traditional.mtx",
+          "originalFilename": "Fig 6E Traditional.mtx",
+          "bytes": 3882,
+          "sha256": "d3f196de5c2c3cf6b0661635cfc386dc9672d797bd90edb88cf5e074069adda6",
+          "source": "10.17632/mtdww9hd3m.1",
+          "sourceUrl": "https://data.mendeley.com/public-files/datasets/mtdww9hd3m/files/2cc0404a-936f-46e4-8dcc-6935778ef8cd/file_downloaded",
+          "role": "published reference matrix",
+          "redistributionEvidence": "https://api.datacite.org/dois/10.17632/mtdww9hd3m.1",
+          "license": "CC-BY-4.0",
+          "sensitiveMetadataReviewed": true,
+          "metadataReview": "FlowJo matrix/SSM XML only: detector identifiers, matrix names, numeric coefficients and software versions; no patient/donor/contact/path values found."
+        }
+      ],
+      "url": "https://github.com/matteobroketa/openflow-benchmark-data/releases/download/autospill-references-v1/autospill-reference-matrices.zip",
+      "bytes": 38833,
+      "sha256": "9718248dc6f32ad2aadf3230adb6f51e7da87d12b11e0d36c94540f91a4e45fb"
+    }
+  ],
+  "benchmarks": {
+    "autospill-mm1-matrix": {
+      "dataset": "MM1",
+      "controls": "MM1",
+      "definition": null
+    },
+    "autospill-mm2-compensation": {
+      "dataset": "MM2",
+      "controls": "MM1",
+      "definition": null
+    },
+    "autospill-mm3-population": {
+      "dataset": "MM3",
+      "controls": "MM3",
+      "definition": null
+    }
+  },
+  "referenceMatrices": [
+    "references/Fig 6A AutoSpill.mtx",
+    "references/Fig 6A Traditional.mtx",
+    "references/Fig 6B,C AutoSpill.mtx",
+    "references/Fig 6B,C Traditional.mtx",
+    "references/Fig 6D AutoSpill.mtx",
+    "references/Fig 6D Traditional.mtx",
+    "references/Fig 6E AutoSpill.mtx",
+    "references/Fig 6E Traditional.mtx"
+  ]
+}
