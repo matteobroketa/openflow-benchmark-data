@@ -6,3 +6,11 @@
 inventory.json
 metadata-review.json
 benchmark-cache/
+__pycache__/
+*.[Ll][Mm][Dd]
+*.[Mm][Qq][Dd]
+*.[Aa][Cc][Ss]
+*.[Cc][6]
+*.[Rr][Ii][Ff]
+*.[Dd][Aa][Ff]
+*.[Xx][Ii][Tt]
