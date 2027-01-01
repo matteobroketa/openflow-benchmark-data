@@ -27,27 +27,27 @@ python tools/benchmark_data.py acs <file.acs or dataset id>
 |---|---|---|
 | `.fcs`, `.lmd`, `.001` | FCS 2.0, 3.0, 3.1 | Broad vendor range, plus malformed and edge-case files |
 | `.acs` | ISAC archive (ZIP) | FlowJo, Cytobank, ISAC reference and Attune CytPix with images: see [docs/ACS_IMAGES.md](docs/ACS_IMAGES.md) |
+| `.jo` | Legacy FlowJo Mac workspace, binary | `jo-flowjo-mac-with-fcs` is complete: its FCS files match by GUID |
 | `.wsp`, `.wspt` | FlowJo 10 workspace, template | |
 | `.xml` | FlowJo Mac 9 workspace, FACSDiva experiment, Gating-ML | |
 | `.xit` | Beckman CytExpert experiment | .NET BinaryFormatter stream: parse it, never deserialize it |
 | `.mqd` | Miltenyi MACSQuant native | Header is `MQD3.1`, not FCS |
 | `.c6` | BD Accuri CFlow workspace | ZIP containing FCS |
-| `.wtml` | Cytek SpectroFlo worksheet | |
+| `.wtml`, `.expt`, `.ust` | Cytek SpectroFlo worksheet, experiment, settings | XML |
 | `.rif`, `.cif`, `.daf` | Amnis ImageStream raw, compensated, analysis | |
 
 Each entry has a `rights` value:
 
-- `open-data-licence`: the depositor put CC BY 4.0 or CC0 on the data record itself. CC BY requires attribution. `--open-only` selects these.
+- `open-data-licence`: the depositor put CC BY 4.0, CC0 or a public domain mark on the data record itself. Figshare's API leaves some licences blank; for those, `licenceEvidence` links the DataCite record that states it. CC BY requires attribution. `--open-only` selects these.
 - `repository-licence`: test files inside an open-source project. The project licence is the only statement, and it may not have been written with the data in mind. Use these for testing, and check before relying on them for anything else.
 
 `cyt` is the instrument string read from the file itself. It can disagree with `instrument` where a source project labelled its files differently.
 
 ### Known gaps
 
-- **`.jo` (legacy FlowJo Mac):** no openly licensed file found. `workspace-flowjo-mac-xml` is a FlowJo 9.5.2 workspace saved as XML, the closest substitute.
-- **Not found on Zenodo by instrument name:** Sony ID7000 and SH800, Bigfoot, ZE5, Apogee, NanoFCM. BD FACSDiscover has a name match but no confirmed file.
-- **Also not found:** `.xitc`, Kaluza `.analysis`, FCS Express `.fey`.
-- **Not searched:** FlowRepository, Dryad, Figshare, OSF, Dataverse and Cytobank were unreachable from the environment used for this survey (2027-01-01). FlowRepository FR-FCM-ZZZ4 is a vendor test set worth checking next.
+- **Instruments not found on Zenodo or Figshare:** Sony SH800, Bigfoot, ZE5, Apogee. BD FACSDiscover has a name match on Zenodo but no confirmed file.
+- **Formats not found:** `.xitc`, Kaluza `.analysis`, FCS Express `.fey`.
+- **Not searched (attempted 2027-01-01):** FlowRepository reset every connection, Dryad and OSF refused automated requests, and Harvard Dataverse rate-limited every query. FlowRepository FR-FCM-ZZZ4 is a vendor test set worth checking by hand in a browser.
 
 ## Missing original events
 

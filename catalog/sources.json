@@ -1711,6 +1711,426 @@
      "url": "https://downloads.sourceforge.net/project/flowcyt/Archival%20Cytometry%20Standard/Examples/Example01.acs"
     }
    ]
+  },
+  {
+   "id": "jo-flowjo-mac-7",
+   "title": "S7 File -",
+   "vendor": "FlowJo",
+   "instrument": "FlowJo for Mac",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.1371/journal.pone.0248290.s006",
+   "landing": "https://figshare.com/articles/dataset/_/14358115",
+   "notes": "Legacy binary .jo (signature 'FlowJo' + NUL). Companion FCS not in the record.",
+   "files": [
+    {
+     "name": "pone.0248290.s006.jo",
+     "format": "jo",
+     "bytes": 121459,
+     "md5": "1b87a4d657df902c7672e087515b92e5",
+     "url": "https://ndownloader.figshare.com/files/27410566"
+    }
+   ]
+  },
+  {
+   "id": "jo-flowjo-mac-6",
+   "title": "S6 File -",
+   "vendor": "FlowJo",
+   "instrument": "FlowJo for Mac",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.1371/journal.pone.0248290.s005",
+   "landing": "https://figshare.com/articles/dataset/_/14358112",
+   "notes": "Smallest .jo found; same paper as jo-flowjo-mac-7.",
+   "files": [
+    {
+     "name": "pone.0248290.s005.jo",
+     "format": "jo",
+     "bytes": 52040,
+     "md5": "41adbe00eca5bda6b1637c6af6ae52fc",
+     "url": "https://ndownloader.figshare.com/files/27410563"
+    }
+   ]
+  },
+  {
+   "id": "jo-flowjo-mac-with-fcs",
+   "title": "SOX2 and PI3K Cooperate to Induce and Stabilize a Squamous-Committed Stem Cell Injury State during Lung Squamous Cell Carcinoma Pathogenesis",
+   "vendor": "FlowJo",
+   "instrument": "BD FACSCanto II",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.1371/journal.pbio.1002581",
+   "landing": "https://figshare.com/articles/dataset/_/4256378",
+   "notes": "Complete legacy case: the .jo embeds the GUIDs and $FIL names of exactly these two FCS files (S3 = Specimen_001_uninf_CD44_APC.fcs, S4 = Specimen_001_uninf.fcs). Match by GUID, because the deposit renamed them.",
+   "files": [
+    {
+     "name": "S5 Data.jo",
+     "format": "jo",
+     "bytes": 92598,
+     "md5": "f65bf92d85e113bd8283519307d49bf2",
+     "url": "https://ndownloader.figshare.com/files/6937688"
+    },
+    {
+     "name": "S3 Data.fcs",
+     "format": "fcs",
+     "bytes": 4002208,
+     "md5": "9e11a50da80e2171d34f71cf267a3c35",
+     "url": "https://ndownloader.figshare.com/files/6937673",
+     "cyt": "FACSCantoII"
+    },
+    {
+     "name": "S4 Data.fcs",
+     "format": "fcs",
+     "bytes": 2509391,
+     "md5": "3bf8e8628254e21866b4506f51ca3747",
+     "url": "https://ndownloader.figshare.com/files/6937682",
+     "cyt": "FACSCantoII"
+    }
+   ]
+  },
+  {
+   "id": "jo-flowjo-mac-large",
+   "title": "B cell flow cytometry data (FlowJo + FCS files) from the NIH/CHI influenza vaccination study",
+   "vendor": "FlowJo",
+   "instrument": "not recorded",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.35092/yhjc.11530218.v1",
+   "landing": "https://figshare.com/articles/dataset/_/11530218",
+   "notes": "5.6 MB .jo naming several hundred FCS files. They are in the same record as three ZIPs, 6.4 GB in total, not listed here.",
+   "files": [
+    {
+     "name": "Flu_vaccination_flow_B2.jo",
+     "format": "jo",
+     "bytes": 5605188,
+     "md5": "f382ca32ecc27d314b1abc80cf0cb784",
+     "url": "https://ndownloader.figshare.com/files/20706714"
+    }
+   ]
+  },
+  {
+   "id": "acs-cytpix-small",
+   "title": "6 hrs heat duration",
+   "vendor": "Thermo Fisher",
+   "instrument": "Attune CytPix",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.28891280.v1",
+   "landing": "https://figshare.com/articles/dataset/_/28891280",
+   "notes": "Imaging ACS of bacteria: 8 and 100 images, no masks. The best starting point for image support.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.28891280.v1",
+   "files": [
+    {
+     "name": "24-07-02 Day0 -- Epoch.plate0_Experiment_10^-2 dilution_H11.acs",
+     "format": "acs",
+     "bytes": 923004,
+     "md5": "1b70fd8cb96afa1d351a1f10e702daa7",
+     "url": "https://ndownloader.figshare.com/files/54050633"
+    },
+    {
+     "name": "24-07-02 Day1 -- Epoch.plate1_Experiment_10^-2 dilution_G11.acs",
+     "format": "acs",
+     "bytes": 8469172,
+     "md5": "1c4be0dcd38bae5d5a82077093e432e1",
+     "url": "https://ndownloader.figshare.com/files/54050957"
+    }
+   ]
+  },
+  {
+   "id": "acs-cytpix-edge-cases",
+   "title": "Autofluorescence of PVAT preadipocytes",
+   "vendor": "Thermo Fisher",
+   "instrument": "Attune CytPix",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.32374152.v1",
+   "landing": "https://figshare.com/articles/dataset/_/32374152",
+   "notes": "First: 1 image, 6 events. Second: 376 events flagged as imaged but only 368 images present (394 to 401 missing), masks named .masks.zip, capture settings XML.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.32374152.v1",
+   "files": [
+    {
+     "name": "Autofluorescence_Rat1_051525_Group_scWAT1.acs",
+     "format": "acs",
+     "bytes": 150714,
+     "md5": "eb11d2f430d7af9615a37cb1cc38528b",
+     "url": "https://ndownloader.figshare.com/files/64843350"
+    },
+    {
+     "name": "Autofluorescence_Rats.2.and.3.0519.2025_Group_SC2.acs",
+     "format": "acs",
+     "bytes": 46475080,
+     "md5": "580be4c3f7b95a3e994274fe58d31eaf",
+     "url": "https://ndownloader.figshare.com/files/64843353"
+    }
+   ]
+  },
+  {
+   "id": "xit-cytoflex-s-with-fcs",
+   "title": "Exosome modulation of macrophage polarization promotes esophageal squamous carcinoma progression",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX S",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.29897588.v1",
+   "landing": "https://figshare.com/articles/dataset/_/29897588",
+   "notes": "Two XIT experiments with one of their FCS files.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.29897588.v1",
+   "files": [
+    {
+     "name": "Exp_20250403_1.xit",
+     "format": "xit",
+     "bytes": 99614,
+     "md5": "f17b982d5ba3cc87fa527cc45ff38f7a",
+     "url": "https://ndownloader.figshare.com/files/57143345"
+    },
+    {
+     "name": "Exp_20250321_1.xit",
+     "format": "xit",
+     "bytes": 113496,
+     "md5": "f10f676f8a2e34a0da7b3be1efe7ec21",
+     "url": "https://ndownloader.figshare.com/files/57143399"
+    },
+    {
+     "name": "Blank.fcs",
+     "format": "fcs",
+     "bytes": 1290696,
+     "md5": "7495f25fe0c4a58e0167e9dff945d9d3",
+     "url": "https://ndownloader.figshare.com/files/57143363",
+     "cyt": "CytoFLEX S"
+    }
+   ]
+  },
+  {
+   "id": "xit-cytoflex-apoptosis",
+   "title": "Flow cytometry data",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.28557578.v2",
+   "landing": "https://figshare.com/articles/dataset/_/28557578",
+   "notes": "XIT with FCS and the CytExpert summary XML.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.28557578.v2",
+   "files": [
+    {
+     "name": "APOPTOSIS.xit",
+     "format": "xit",
+     "bytes": 93133,
+     "md5": "327275a9cd8a33a495bf7414109d557e",
+     "url": "https://ndownloader.figshare.com/files/52861943"
+    },
+    {
+     "name": "Blank-1.fcs",
+     "format": "fcs",
+     "bytes": 1081608,
+     "md5": "e5e002d6bc22a171356351a470a58616",
+     "url": "https://ndownloader.figshare.com/files/52861946",
+     "cyt": "CytoFLEX"
+    },
+    {
+     "name": "Blank-2.fcs",
+     "format": "fcs",
+     "bytes": 999624,
+     "md5": "81b232c511a69248b4451007d48a4030",
+     "url": "https://ndownloader.figshare.com/files/52861952",
+     "cyt": "CytoFLEX"
+    },
+    {
+     "name": "ExpSummaryForAPI.xml",
+     "format": "xml",
+     "bytes": 1193,
+     "md5": "c5553f3672f3e4ef6b4639e5660dcd93",
+     "url": "https://ndownloader.figshare.com/files/52861949"
+    }
+   ]
+  },
+  {
+   "id": "mqd-macsquant-v3",
+   "title": "Subpopulation Analysis of Large and Small Peritoneal Macrophages",
+   "vendor": "Miltenyi Biotec",
+   "instrument": "MACSQuant Analyzer 10",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.35271745.v1",
+   "landing": "https://figshare.com/articles/dataset/_/35271745",
+   "notes": "MQD3.1 written by MACSQuantify 3.0.2, the newest build found.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.35271745.v1",
+   "files": [
+    {
+     "name": "BL2026-07-281-2233331.0011.mqd",
+     "format": "mqd",
+     "bytes": 399906,
+     "md5": "8c0b2fa07f5db81349ee1a0c13df4870",
+     "url": "https://ndownloader.figshare.com/files/72423790",
+     "cyt": "MACSQuant Analyzer 10,3.0.2+0.ga58d48e37f"
+    },
+    {
+     "name": "BL2026-08-04A1-1-23312.0020.mqd",
+     "format": "mqd",
+     "bytes": 428948,
+     "md5": "c092dadddd7892ac82ae230792f97a75",
+     "url": "https://ndownloader.figshare.com/files/72423739",
+     "cyt": "MACSQuant Analyzer 10,3.0.2+0.ga58d48e37f"
+    }
+   ]
+  },
+  {
+   "id": "fcs-macsquant-tyto",
+   "title": "MACSQuant Tyto run reports, fcs files, raw data",
+   "vendor": "Miltenyi Biotec",
+   "instrument": "MACSQuant Tyto",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.28398203.v3",
+   "landing": "https://figshare.com/articles/dataset/_/28398203",
+   "notes": "FCS3.1 with a segment offset of 0 in the header, so offsets must come from TEXT.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.28398203.v3",
+   "files": [
+    {
+     "name": "adm2024-06-26_1x2500_platelets_cd61pe_sort.004.fcs",
+     "format": "fcs",
+     "bytes": 1944911,
+     "md5": "3f8805cf074b5824f98ed6377410c506",
+     "url": "https://ndownloader.figshare.com/files/60129500",
+     "cyt": "MACSQuant Tyto,1.1.1.0"
+    }
+   ]
+  },
+  {
+   "id": "c6-accuri-small",
+   "title": "Primary data for \"Long-term engraftment and maturation of autologous iPSC-derived cardiomyocytes in two rhesus macaques\"",
+   "vendor": "BD",
+   "instrument": "Accuri C6 (CFlow)",
+   "licence": "Public-Domain",
+   "rights": "open-data-licence",
+   "doi": "10.25444/nhlbi.26543665.v1",
+   "landing": "https://figshare.com/articles/dataset/_/26543665",
+   "notes": "Smaller CFlow workspace.",
+   "files": [
+    {
+     "name": "Fig S1D_2024-02-23 rhiPSC-CM - SSEA4, CD90, CD105.c6",
+     "format": "c6",
+     "bytes": 4437315,
+     "md5": "df00a9500ad92a0418447d2519de787f",
+     "url": "https://ndownloader.figshare.com/files/49614987"
+    }
+   ]
+  },
+  {
+   "id": "fcs-nanofcm",
+   "title": "Characterization of nanoparticles and fluorescent recombinant extracellular vesicles with three high-sensitivity flow cytometers. Lozano-Andrés et al. Flow cytometry files",
+   "vendor": "NanoFCM",
+   "instrument": "Flow NanoAnalyzer",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.32323827.v1",
+   "landing": "https://figshare.com/articles/dataset/_/32323827",
+   "notes": "Nanoparticle cytometry.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.32323827.v1",
+   "files": [
+    {
+     "name": "2019-11-17  BC08042019NF 021                   15.fcs",
+     "format": "fcs",
+     "bytes": 53817,
+     "md5": "29b102f023cb4d1f37f075c2f3e30762",
+     "url": "https://ndownloader.figshare.com/files/64699689",
+     "cyt": "Flow NanoAnalyzer"
+    },
+    {
+     "name": "BC11042019IF_010.fcs",
+     "format": "fcs",
+     "bytes": 122098,
+     "md5": "26db4bd4a9bede7e12ccbf8b2f5a41e4",
+     "url": "https://ndownloader.figshare.com/files/64699716",
+     "cyt": "BD Influx System (USB)"
+    }
+   ]
+  },
+  {
+   "id": "fcs-sony-id7000",
+   "title": "35-color full spectrum flowcytometry panel for immunophenotyping of murine cancer models",
+   "vendor": "Sony",
+   "instrument": "ID7000",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.28748966.v3",
+   "landing": "https://figshare.com/articles/dataset/_/28748966",
+   "notes": "Spectral, FCS3.1.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.28748966.v3",
+   "files": [
+    {
+     "name": "4T1 Spleen_Full stain.fcs",
+     "format": "fcs",
+     "bytes": 53418852,
+     "md5": "f91ef358803b54448ab82ec3a9232b47",
+     "url": "https://ndownloader.figshare.com/files/63967953",
+     "cyt": "LE-ID7000E"
+    }
+   ]
+  },
+  {
+   "id": "fcs-cytoflex-s-blank",
+   "title": "Flow cytometry data from uOttawa Flow Cytometry & Virometry Core Facility Aurora, CytoFLEX S, SH800, and LSR Fortessa",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX S",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.30584678.v1",
+   "landing": "https://figshare.com/articles/dataset/_/30584678",
+   "notes": "Water blank: a nearly empty file.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.30584678.v1",
+   "files": [
+    {
+     "name": "H2O.fcs",
+     "format": "fcs",
+     "bytes": 12632,
+     "md5": "329ddc551ee0ab89d70a6be97348cb33",
+     "url": "https://ndownloader.figshare.com/files/59449742",
+     "cyt": "CytoFLEX S"
+    }
+   ]
+  },
+  {
+   "id": "spectroflo-experiment",
+   "title": "Arno and Aurora data",
+   "vendor": "Cytek",
+   "instrument": "Aurora (SpectroFlo)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.30066703.v3",
+   "landing": "https://figshare.com/articles/dataset/_/30066703",
+   "notes": "SpectroFlo experiment, assay settings and worksheets.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.30066703.v3",
+   "files": [
+    {
+     "name": "DC1600_Telford_Aurora_analyzer_Option_25.Expt",
+     "format": "expt",
+     "bytes": 431996,
+     "md5": "bcd2193ea622f5d92c40f4ad1dd8cc79",
+     "url": "https://ndownloader.figshare.com/files/57697228"
+    },
+    {
+     "name": "CytekAssaySetting@ForExperiment.UST",
+     "format": "ust",
+     "bytes": 20898,
+     "md5": "57259865f31f0ba4cabf0d49e0ed96cd",
+     "url": "https://ndownloader.figshare.com/files/57697222"
+    },
+    {
+     "name": "Default Raw Worksheet.WTML",
+     "format": "wtml",
+     "bytes": 214651,
+     "md5": "c596ba44a53a58769bc993590a4938ed",
+     "url": "https://ndownloader.figshare.com/files/57697225"
+    },
+    {
+     "name": "Default Unmixed Worksheet.WTML",
+     "format": "wtml",
+     "bytes": 41060,
+     "md5": "1847322232f3461624d4ada6d7bd9bfd",
+     "url": "https://ndownloader.figshare.com/files/57697231"
+    }
+   ]
   }
  ]
 }

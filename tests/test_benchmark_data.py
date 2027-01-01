@@ -68,6 +68,12 @@ class Acs(unittest.TestCase):
                 self.assertFalse(report["images"]["linked"])
                 self.assertIsNone(link)
 
+    def test_reports_flagged_events_whose_image_is_missing(self):
+        _, report, link = bd.read_acs(imaging(add={"run.fcs": fcs([(1, 0), (2, 1), (4, 1), (5, 1)])}))
+        self.assertTrue(report["images"]["linked"])
+        self.assertEqual(report["images"]["flaggedWithoutImage"], [5])
+        self.assertEqual(link["rows"][4], 2)
+
     def test_sample_writes_image_mask_and_row(self):
         with tempfile.TemporaryDirectory() as folder:
             archive, _, link = bd.read_acs(imaging())
@@ -131,6 +137,11 @@ class Fetch(unittest.TestCase):
             archive = zipfile.ZipFile(io.BufferedReader(bd.RangeFile("https://example.org", len(blob)), 4096))
             self.assertEqual(archive.read("25.txt"), bytes([25]) * 5000)
             self.assertLess(requests.call_count, len(blob) // 4096 // 2)
+
+
+    def test_remote_failure_is_not_reported_as_a_bad_zip(self):
+        with mock.patch.object(bd, "open_url", side_effect=OSError("HTTP 429")), self.assertRaisesRegex(ValueError, "429"):
+            zipfile.ZipFile(io.BufferedReader(bd.RangeFile("https://example.org", 9999)))
 
 
 class Catalogue(unittest.TestCase):

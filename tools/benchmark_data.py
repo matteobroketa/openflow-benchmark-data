@@ -85,7 +85,7 @@ def select(datasets, ids=(), formats=(), vendors=(), open_only=False):
 
 # --- download --------------------------------------------------------------
 
-def open_url(url, headers=None, attempts=4):
+def open_url(url, headers=None, attempts=5):
     for attempt in range(attempts):
         try:
             return urllib.request.urlopen(urllib.request.Request(url, headers={**AGENT, **(headers or {})}), timeout=60)
@@ -159,10 +159,13 @@ class RangeFile(io.RawIOBase):
         if number not in self.blocks:
             start = number * self.BLOCK
             end = min(start + self.BLOCK, self.size) - 1
-            with open_url(self.url, {"Range": f"bytes={start}-{end}"}) as response:
-                if response.status != 206:
-                    raise ValueError(f"Host ignores range requests, fetch the whole file instead: {self.url}")
-                self.blocks[number] = response.read()
+            try:
+                with open_url(self.url, {"Range": f"bytes={start}-{end}"}) as response:
+                    if response.status != 206:
+                        raise ValueError(f"Host ignores range requests, fetch the whole file instead: {self.url}")
+                    self.blocks[number] = response.read()
+            except OSError as error:  # zipfile would report this as "not a zip file"
+                raise ValueError(f"Remote read failed: {error}: {self.url}") from error
             if len(self.blocks[number]) != end - start + 1:
                 raise ValueError(f"Short range response: {self.url}")
             while len(self.blocks) > 32:
@@ -209,7 +212,7 @@ KINDS = (
     ("fcs", r"\.(fcs|lmd)$"),
     ("workspace", r"\.(wsp|wspt|jo)$"),
     ("image", r"\.(tiff?|png|jpe?g|bmp|gif)$"),
-    ("masks", r"_masks\.zip$"),
+    ("masks", r"[_.]masks\.zip$"),
     ("gating", r"(_gates|gate_ml[^/]*|^gating/[^/]*)\.xml$"),
     ("table", r"\.(csv|tsv|txt)$"),
 )
@@ -252,8 +255,9 @@ def classify(archive, info):
 def read_acs(stream):
     """Describe an ACS container and link its images to FCS events.
 
-    Linkage is reported only when it is proven: the numbered images must be
-    exactly the events that one, and only one, FCS member flags as imaged.
+    Linkage is reported only when it is proven: every numbered image must be an
+    event that one, and only one, FCS member flags as imaged. Flagged events may
+    lack an image, because real exports sometimes stop before the last ones.
     """
     archive = zipfile.ZipFile(stream)
     members = collections.defaultdict(list)
@@ -277,12 +281,14 @@ def read_acs(stream):
     if images and len(images) == len(members["image"]):
         for info in members["fcs"]:
             keys, columns = fcs_columns(archive.read(info), ("Event", "ImageFlag"))
-            if columns and {int(e) for e, f in zip(columns["Event"], columns["ImageFlag"]) if f} == set(images):
-                linked.append((info, keys, columns))
+            flagged = {int(e) for e, f in zip(columns["Event"], columns["ImageFlag"]) if f} if columns else set()
+            if flagged >= set(images):
+                linked.append((info, keys, columns, flagged))
     if len(linked) == 1:
-        info, keys, columns = linked[0]
+        info, keys, columns, flagged = linked[0]
         rows = {int(e): row for row, e in enumerate(columns["Event"])}
         report["images"].update(linked=True, fcs=info.filename, instrument=keys.get("$CYT"), events=int(keys["$TOT"]),
+                                flaggedWithoutImage=sorted(flagged - set(images)),
                                 rule="image N is the event whose Event value is N")
         return archive, report, {"fcs": info, "images": images, "rows": rows, "masks": members["masks"]}
     return archive, report, None
