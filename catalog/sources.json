@@ -2035,14 +2035,6 @@
      "md5": "29b102f023cb4d1f37f075c2f3e30762",
      "url": "https://ndownloader.figshare.com/files/64699689",
      "cyt": "Flow NanoAnalyzer"
-    },
-    {
-     "name": "BC11042019IF_010.fcs",
-     "format": "fcs",
-     "bytes": 122098,
-     "md5": "26db4bd4a9bede7e12ccbf8b2f5a41e4",
-     "url": "https://ndownloader.figshare.com/files/64699716",
-     "cyt": "BD Influx System (USB)"
     }
    ]
   },
@@ -2129,6 +2121,284 @@
      "bytes": 41060,
      "md5": "1847322232f3461624d4ada6d7bd9bfd",
      "url": "https://ndownloader.figshare.com/files/57697231"
+    }
+   ]
+  },
+  {
+   "id": "fcs-bd-influx",
+   "title": "Characterization of nanoparticles and fluorescent recombinant extracellular vesicles with three high-sensitivity flow cytometers. Lozano-Andrés et al. Flow cytometry files",
+   "vendor": "BD",
+   "instrument": "Influx",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.32323827.v1",
+   "landing": "https://figshare.com/articles/dataset/_/32323827",
+   "notes": "Small Influx file from a cross-platform nanoparticle study.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.32323827.v1",
+   "files": [
+    {
+     "name": "BC11042019IF_010.fcs",
+     "format": "fcs",
+     "bytes": 122098,
+     "md5": "26db4bd4a9bede7e12ccbf8b2f5a41e4",
+     "url": "https://ndownloader.figshare.com/files/64699716",
+     "cyt": "BD Influx System (USB)"
+    }
+   ]
+  },
+  {
+   "id": "events-1m-gallios",
+   "title": "The skin commensal yeast Malassezia triggers a Th17-response that coordinates anti-fungal immunity and exacerbates skin inflammation",
+   "vendor": "Beckman Coulter",
+   "instrument": "Gallios (Kaluza export)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.2577503",
+   "landing": "https://zenodo.org/records/2577503",
+   "notes": "Large single file, tier 1. Integer data.",
+   "files": [
+    {
+     "name": "FigS3D_FACS_IL17 ICS M pachyd_d2_exp51_vehicle 1-2018-09-07-175005-13.fcs",
+     "format": "fcs",
+     "bytes": 72014268,
+     "md5": "30be42ae8f568549b0ed0360b0d07bf4",
+     "url": "https://zenodo.org/records/2577503/files/FigS3D_FACS_IL17%20ICS%20M%20pachyd_d2_exp51_vehicle%201-2018-09-07-175005-13.fcs?download=1",
+     "cyt": "Gallios (Kaluza)",
+     "events": 1500000
+    }
+   ]
+  },
+  {
+   "id": "events-2m-cytoflex",
+   "title": "Flow cytometry data of \"The impact of storage on extracellular vesicles: a systematic study\" experiments",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX S",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.5257247",
+   "landing": "https://zenodo.org/records/5257247",
+   "notes": "Large single file, tier 2. Float data, so memory can be compared with the integer tier.",
+   "files": [
+    {
+     "name": "Fresh_WT EVs NC 1to200_2.fcs",
+     "format": "fcs",
+     "bytes": 104208192,
+     "md5": "cf395684ed9109508a3fad5a8986af81",
+     "url": "https://zenodo.org/records/5257247/files/Fresh_WT%20EVs%20NC%201to200_2.fcs?download=1",
+     "cyt": "CytoFLEX S",
+     "events": 1860736
+    }
+   ]
+  },
+  {
+   "id": "events-10m-canto",
+   "title": "mTORC1 in thymic epithelial cells is critical for thymopoiesis, T-cell generation, and temporal control of gdT17 development and TCRg/d recombination",
+   "vendor": "BD",
+   "instrument": "FACSCanto II",
+   "licence": "CC0-1.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.34843",
+   "landing": "https://zenodo.org/records/34843",
+   "notes": "Large single file, tier 3. Only 10 parameters: many events at moderate size.",
+   "files": [
+    {
+     "name": "Fig_1a_10w.fcs",
+     "format": "fcs",
+     "bytes": 382943167,
+     "md5": "7f50a8a65244cf39ea0ae74ac3a5ceaa",
+     "url": "https://zenodo.org/records/34843/files/Fig_1a_10w.fcs?download=1",
+     "cyt": "FACSCantoII",
+     "events": 9573509
+    }
+   ]
+  },
+  {
+   "id": "events-13m-lsrii",
+   "title": "Data from: Illuminating T cell-dendritic cell interactions in vivo by FlAsHing antigens",
+   "vendor": "BD",
+   "instrument": "LSR II",
+   "licence": "CC0-1.0",
+   "rights": "open-data-licence",
+   "doi": "10.5061/dryad.v15dv4239",
+   "landing": "https://zenodo.org/records/10477219",
+   "notes": "Large single file, tier 4. Largest direct instrument recording found.",
+   "files": [
+    {
+     "name": "OTII_in_vivo_Day_1_030818_Tube_005_015.fcs",
+     "format": "fcs",
+     "bytes": 841288910,
+     "md5": "d105d119965fe8297528964764095208",
+     "url": "https://zenodo.org/records/10477219/files/OTII_in_vivo_Day_1_030818_Tube_005_015.fcs?download=1",
+     "cyt": "LSRII",
+     "events": 13145065
+    }
+   ]
+  },
+  {
+   "id": "events-20m-aurora",
+   "title": "ggfromBelgium/FCS_Automated_Clustering: v1.0.0 — Initial release",
+   "vendor": "Cytek",
+   "instrument": "Aurora",
+   "licence": "MIT",
+   "rights": "repository-licence",
+   "doi": "10.5281/zenodo.22893791",
+   "landing": "https://zenodo.org/records/22893791",
+   "notes": "Large single file, tier 5: most events found. Merged from several samples by analysis software, just under 2 GiB. MIT licence covers the release that contains it.",
+   "files": [
+    {
+     "name": "lymphoid_young_SLE_old_SLE.fcs",
+     "format": "fcs",
+     "bytes": 2063784787,
+     "md5": "028338ca2e55fed2747c6d40db2d5567",
+     "url": "https://zenodo.org/records/22893791/files/lymphoid_young_SLE_old_SLE.fcs?download=1",
+     "cyt": "Aurora",
+     "events": 19844008
+    }
+   ]
+  },
+  {
+   "id": "fcs-over-2gib-data",
+   "title": "Imaging cytometry data supporting Cleanet manuscript",
+   "vendor": "Cytek Amnis",
+   "instrument": "ImageStream",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.15726118",
+   "landing": "https://zenodo.org/records/15726118",
+   "notes": "Event data alone is 2,170,168,288 bytes, above the signed 32-bit limit of 2,147,483,647. Also 433 parameters. Tests 64-bit offsets, single-buffer limits and very wide files.",
+   "files": [
+    {
+     "name": "AML BM 2.fcs",
+     "format": "fcs",
+     "bytes": 2171182583,
+     "md5": "88ab498c77b4ada2bdecfc802f2e8574",
+     "url": "https://zenodo.org/records/15726118/files/AML%20BM%202.fcs?download=1",
+     "cyt": null,
+     "events": 1252984
+    }
+   ]
+  },
+  {
+   "id": "fcs-cytof-trailing-data",
+   "title": "Cytof Hum mice experiment May 2026 Black and Yellow MDA23 cells NSG-SGM3 - CIRM #1553",
+   "vendor": "Standard BioTools",
+   "instrument": "CyTOF (software 7.1.16401)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.25395590",
+   "landing": "https://zenodo.org/records/25395590",
+   "notes": "Event data ends at 783 MB of a 2.39 GB file. About 1.6 GB of vendor data follows, starting with an XML block, and no FCS keyword declares it. Read by offsets, never to end of file.",
+   "files": [
+    {
+     "name": "M_Y30_SP_01_1.fcs",
+     "format": "fcs",
+     "bytes": 2390918377,
+     "md5": "5cee56c8c1e91c0414ae1d659b36a5ae",
+     "url": "https://zenodo.org/records/25395590/files/M_Y30_SP_01_1.fcs?download=1",
+     "cyt": "DVSSCIENCES-FLUIDIGM-CYTOF-7.1.16401",
+     "events": 2965352
+    }
+   ]
+  },
+  {
+   "id": "ncf-novoexpress",
+   "title": "Flow cytometry data and image data -Efficacy, safety and single-cell analysis of neoadjuvant immunochemotherapy in locally advanced oral squamous cell carcinoma: a phase II trial",
+   "vendor": "Agilent",
+   "instrument": "NovoCyte (NovoExpress)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.14993113",
+   "landing": "https://zenodo.org/records/14993113",
+   "notes": "Native NovoExpress experiment: a SQLite 3 database. Only 1.5 GB or larger examples found.",
+   "files": [
+    {
+     "name": "Fig 9f,h,j.ncf",
+     "format": "ncf",
+     "bytes": 1468448768,
+     "md5": "63205f4c18c9ec03dbe47d2d6d864a91",
+     "url": "https://zenodo.org/records/14993113/files/Fig%209f%2Ch%2Cj.ncf?download=1"
+    }
+   ]
+  },
+  {
+   "id": "nfa-nanofcm-native",
+   "title": "Figure 3 dataset",
+   "vendor": "NanoFCM",
+   "instrument": "Flow NanoAnalyzer",
+   "licence": "CC-BY-SA-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.14270559",
+   "landing": "https://zenodo.org/records/14270559",
+   "notes": "Native NanoFCM: FCS-like keywords under an FNA1.1 signature, 4 x 600,000 floats. Identical shape in a blank and a sample suggests a raw detector trace, not events. ShareAlike licence.",
+   "files": [
+    {
+     "name": "DPBS blank.nfa",
+     "format": "nfa",
+     "bytes": 9600740,
+     "md5": "6ee2ee381ea2b86e07f57acb4a29e611",
+     "url": "https://zenodo.org/records/14270559/files/DPBS%20blank.nfa?download=1"
+    },
+    {
+     "name": "2d 1.0 HCMV 10-fold dilution.nfa",
+     "format": "nfa",
+     "bytes": 9600740,
+     "md5": "d90e20b82dbdbcaa7a1937612a2535e6",
+     "url": "https://zenodo.org/records/14270559/files/2d%201.0%20HCMV%2010-fold%20dilution.nfa?download=1"
+    }
+   ]
+  },
+  {
+   "id": "mfl-modfit-with-fcs",
+   "title": "Cyprinid herpesvirus 3 was not replicate in EPC cells but mediated cell cycle arrest in the S phase",
+   "vendor": "Verity ModFit",
+   "instrument": "CytoFLEX",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.17471786",
+   "landing": "https://zenodo.org/records/17471786",
+   "notes": "ModFit cell-cycle documents for 1.fcs and 2.fcs in xit-cytexpert-with-fcs: one experiment in three formats.",
+   "files": [
+    {
+     "name": "1_fcs.mfl",
+     "format": "mfl",
+     "bytes": 210707,
+     "md5": "e2e4909740915c4313b48a48ad7d0fc4",
+     "url": "https://zenodo.org/records/17471786/files/1_fcs.mfl?download=1"
+    },
+    {
+     "name": "2_fcs.mfl",
+     "format": "mfl",
+     "bytes": 210577,
+     "md5": "fc08be390345d463e58fa3f51ea0cc53",
+     "url": "https://zenodo.org/records/17471786/files/2_fcs.mfl?download=1"
+    }
+   ]
+  },
+  {
+   "id": "fey-fcs-express",
+   "title": "6 hrs heat duration",
+   "vendor": "De Novo FCS Express",
+   "instrument": "Attune CytPix",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.28891280.v1",
+   "landing": "https://figshare.com/articles/dataset/_/28891280",
+   "notes": "FCS Express layouts from the same deposit as acs-cytpix-small. A ZIP whose entries are encrypted, so recognising it and giving a clear message may be all that is possible.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.28891280.v1",
+   "files": [
+    {
+     "name": "2July24--Day0.fey",
+     "format": "fey",
+     "bytes": 48036,
+     "md5": "e7339f0cf33af164e559072bfc353c53",
+     "url": "https://ndownloader.figshare.com/files/54050606"
+    },
+    {
+     "name": "2July24--Day2.fey",
+     "format": "fey",
+     "bytes": 49874,
+     "md5": "60b8f6cc39b24536c9b6271cb17bc3b6",
+     "url": "https://ndownloader.figshare.com/files/54050612"
     }
    ]
   }

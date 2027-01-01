@@ -34,7 +34,31 @@ python tools/benchmark_data.py acs <file.acs or dataset id>
 | `.mqd` | Miltenyi MACSQuant native | Header is `MQD3.1`, not FCS |
 | `.c6` | BD Accuri CFlow workspace | ZIP containing FCS |
 | `.wtml`, `.expt`, `.ust` | Cytek SpectroFlo worksheet, experiment, settings | XML |
+| `.ncf` | Agilent NovoExpress experiment | SQLite 3 database, 1.5 GB |
+| `.nfa` | NanoFCM native | FCS-like keywords, `FNA1.1` signature |
+| `.fey` | FCS Express layout | ZIP with encrypted entries: recognise it, do not expect to read it |
+| `.mfl` | ModFit document | |
 | `.rif`, `.cif`, `.daf` | Amnis ImageStream raw, compensated, analysis | |
+
+### Very large single files
+
+Each of these is one FCS file. `list --min-events 1000000` shows them. They exceed the default 50 MB limit, so pass `--max-mb`.
+
+| Dataset | Events | Parameters | Size | Tests |
+|---|---|---|---|---|
+| `events-1m-gallios` | 1,500,000 | 12, integer | 72 MB | Everyday large file |
+| `events-2m-cytoflex` | 1,860,736 | 14 | 104 MB | Same scale, float |
+| `events-10m-canto` | 9,573,509 | 10 | 383 MB | Many events, few columns |
+| `events-13m-lsrii` | 13,145,065 | 16 | 841 MB | Largest direct recording found |
+| `events-20m-aurora` | 19,844,008 | 26 | 2.06 GB | Most events found (merged file) |
+| `fcs-over-2gib-data` | 1,252,984 | 433 | 2.17 GB | Data past the signed 32-bit limit |
+| `fcs-cytof-trailing-data` | 2,965,352 | 66 | 2.39 GB | 1.6 GB of undeclared data after the events |
+
+```sh
+python tools/benchmark_data.py fetch events-10m-canto --max-mb 400
+```
+
+In all but the first, the header's DATA offsets are 0, because the end offset does not fit its 8-digit field. Readers must use `$BEGINDATA` and `$ENDDATA`. Suggested measures: time to first plot, peak memory, gate update time, and whether event count and statistics stay exact when the display is downsampled.
 
 Each entry has a `rights` value:
 
@@ -45,9 +69,9 @@ Each entry has a `rights` value:
 
 ### Known gaps
 
-- **Instruments not found on Zenodo or Figshare:** Sony SH800, Bigfoot, ZE5, Apogee. BD FACSDiscover has a name match on Zenodo but no confirmed file.
-- **Formats not found:** `.xitc`, Kaluza `.analysis`, FCS Express `.fey`.
-- **Not searched (attempted 2027-01-01):** FlowRepository reset every connection, Dryad and OSF refused automated requests, and Harvard Dataverse rate-limited every query. FlowRepository FR-FCM-ZZZ4 is a vendor test set worth checking by hand in a browser.
+- **Instruments not found on Zenodo or Figshare:** Sony SH800, Bigfoot, ZE5, Apogee, BD FACSDiscover. A sample of ZIPs in matching Zenodo records was checked too.
+- **Formats not found:** `.xitc`, Kaluza `.analysis`, CytoSense `.cyz`, Luminex `.lxb`.
+- **Not searched (attempted 2027-01-01):** FlowRepository was down, Dryad and OSF refused automated requests, and Harvard Dataverse rate-limited every query. FlowRepository FR-FCM-ZZZ4 is a vendor test set worth checking by hand in a browser.
 
 ## Missing original events
 
@@ -59,4 +83,4 @@ The runner and instructions live in https://github.com/matteobroketa/Dropplet (`
 
 ## Raw-data guard
 
-Install the local commit guard with `git config core.hooksPath .githooks`. CI runs `python tools/check_benchmark_data_policy.py --tracked --references-only`. Before any reference release upload, run `python tools/check_benchmark_data_policy.py --release-assets <prepared-reference-assets> --reference-manifest autospill_manifest.json`. Only the pinned reference ZIP, manifest and checksum list are permitted; FCS files, renamed FCS, other raw vendor formats (`.lmd`, `.mqd`, `.acs`, `.c6`, `.xit`, `.rif`, `.cif`, `.daf`) and any of these in nested archives are rejected. There is no raw-data release publisher or archive-preparation command. Do not bypass the guard with `--no-verify` or manually upload raw data through GitHub.
+Install the local commit guard with `git config core.hooksPath .githooks`. CI runs `python tools/check_benchmark_data_policy.py --tracked --references-only`. Before any reference release upload, run `python tools/check_benchmark_data_policy.py --release-assets <prepared-reference-assets> --reference-manifest autospill_manifest.json`. Only the pinned reference ZIP, manifest and checksum list are permitted; FCS files, renamed FCS, other raw vendor formats (`.lmd`, `.mqd`, `.acs`, `.c6`, `.xit`, `.rif`, `.cif`, `.daf`, `.nfa`, `.ncf`) and any of these in nested archives are rejected. There is no raw-data release publisher or archive-preparation command. Do not bypass the guard with `--no-verify` or manually upload raw data through GitHub.

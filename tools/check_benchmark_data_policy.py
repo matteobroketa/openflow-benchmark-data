@@ -17,7 +17,7 @@ SYNTHETIC_SHA256 = "df3ff3866b7801a67db688c4f1cdb96c630037b0950e00207111d337d69c
 
 
 # Vendor containers that hold raw events or per-event images without an .fcs name.
-RAW_VENDOR = re.compile(r"\.(?:lmd|mqd|acs|c6|rif|cif|daf|xit|xitc)$", re.I)
+RAW_VENDOR = re.compile(r"\.(?:lmd|mqd|acs|c6|rif|cif|daf|xit|xitc|nfa|ncf)$", re.I)
 
 
 def reject_vendor_raw(name, header):

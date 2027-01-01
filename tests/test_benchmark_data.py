@@ -148,6 +148,10 @@ class Catalogue(unittest.TestCase):
     def test_shipped_catalogue_is_valid(self):
         self.assertEqual(bd.validate(bd.load_catalog()), [])
 
+    def test_select_by_event_count(self):
+        sizes = [item["events"] for _, item in bd.select(bd.load_catalog(), min_events=10_000_000)]
+        self.assertEqual(sorted(sizes), [13_145_065, 19_844_008])
+
     def test_validate_reports_bad_entries(self):
         bad = {"id": "Bad Id", "rights": "?", "files": [{"name": "../x", "url": "http://x", "bytes": 0, "md5": "zz"}]}
         self.assertGreaterEqual(len(bd.validate([bad])), 6)

@@ -65,7 +65,7 @@ def validate(datasets):
     return problems
 
 
-def select(datasets, ids=(), formats=(), vendors=(), open_only=False):
+def select(datasets, ids=(), formats=(), vendors=(), open_only=False, min_events=0):
     """Yield (dataset, file) pairs matching every given filter."""
     unknown = set(ids) - {d["id"] for d in datasets}
     if unknown:
@@ -79,7 +79,7 @@ def select(datasets, ids=(), formats=(), vendors=(), open_only=False):
         if open_only and data["rights"] != "open-data-licence":
             continue
         for item in data["files"]:
-            if not formats or item["format"] in formats:
+            if (not formats or item["format"] in formats) and item.get("events", 0) >= min_events:
                 yield data, item
 
 
@@ -342,6 +342,7 @@ def main(argv=None):
         sub.add_argument("ids", nargs="*")
         sub.add_argument("--format", action="append", default=[])
         sub.add_argument("--vendor", action="append", default=[])
+        sub.add_argument("--min-events", type=int, default=0, help="only files with a recorded event count of at least this")
         sub.add_argument("--open-only", action="store_true", help="only data whose depositor applied an open licence to it")
         if name == "fetch":
             sub.add_argument("--all", action="store_true")
@@ -369,13 +370,13 @@ def main(argv=None):
                         raise ValueError("No proven image-to-event link, so nothing was sampled")
                     print(f"Wrote {len(sample_acs(archive, link, args.sample, args.out))} images to {args.out}")
         else:
-            chosen = list(select(load_catalog(), args.ids, args.format, args.vendor, args.open_only))
+            chosen = list(select(load_catalog(), args.ids, args.format, args.vendor, args.open_only, args.min_events))
             if args.command == "list":
                 for data, item in chosen:
                     print(f"{data['id']:34} {item['format']:5} {item['bytes'] / 1e6:8.1f} MB  {data['licence']:13} {data['instrument']} | {item['name']}")
             else:
-                if not (args.all or args.ids or args.format or args.vendor):
-                    raise ValueError("Name a dataset id, --format, --vendor or --all")
+                if not (args.all or args.ids or args.format or args.vendor or args.min_events):
+                    raise ValueError("Name a dataset id, --format, --vendor, --min-events or --all")
                 failed = 0
                 for data, item in chosen:
                     label = f"{data['id']}/{item['name']}"
