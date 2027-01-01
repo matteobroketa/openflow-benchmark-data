@@ -1,0 +1,2406 @@
+{
+ "schemaVersion": 1,
+ "reviewed": "2027-01-01",
+ "datasets": [
+  {
+   "id": "acs-cytpix-images",
+   "title": "Polyploidy of MDA-MB-231 cells drives increased extravasation with enhanced cell-matrix adhesion",
+   "vendor": "Thermo Fisher",
+   "instrument": "Attune CytPix",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.12734667",
+   "landing": "https://zenodo.org/records/12734667",
+   "notes": "Imaging flow ACS: 1 FCS, 7,277 per-event 200x200 16-bit TIFFs, one segmentation-mask JSON per image, no workspace.",
+   "files": [
+    {
+     "name": "MDA231-EGFP_Experiment_MDA231_small2.acs",
+     "format": "acs",
+     "bytes": 783414968,
+     "md5": "b714423ac200029e1e1f5971d96517e3",
+     "url": "https://zenodo.org/records/12734667/files/MDA231-EGFP_Experiment_MDA231_small2.acs?download=1"
+    }
+   ]
+  },
+  {
+   "id": "acs-flowjo-minimal",
+   "title": "Flow Cytometry Data from \"Bacterial cell surface characterization by phage display coupled to high-throughput sequencing\"",
+   "vendor": "FlowJo",
+   "instrument": "not recorded",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.12826667",
+   "landing": "https://zenodo.org/records/12826667",
+   "notes": "FlowJo ACS: 1 WSP + 8 FCS + ToC. 12 more ACS files in the record.",
+   "files": [
+    {
+     "name": "fig-5b_sfig-33a.acs",
+     "format": "acs",
+     "bytes": 26405524,
+     "md5": "16314da8872ecba378aac693c2c0c188",
+     "url": "https://zenodo.org/records/12826667/files/fig-5b_sfig-33a.acs?download=1"
+    }
+   ]
+  },
+  {
+   "id": "acs-flowjo-gatingml",
+   "title": "Small Molecular Weight Polyfluoroalkyl Phosphonates Induce ROS-Mediated Cytotoxicity in Glioblastoma Cells: A Molecular Mechanism Study",
+   "vendor": "FlowJo",
+   "instrument": "not recorded",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.16272119",
+   "landing": "https://zenodo.org/records/16272119",
+   "notes": "FlowJo ACS with a per-sample *_gates.xml beside the WSP. ToC.xml is truncated mid-attribute and lists an absolute Windows path with non-ASCII characters: readers must survive both.",
+   "files": [
+    {
+     "name": "Annexin V-ZOT5-1-Me_v2_24 h.acs",
+     "format": "acs",
+     "bytes": 4129606,
+     "md5": "cbd2902ef1ba4330f044f94de36de122",
+     "url": "https://zenodo.org/records/16272119/files/Annexin%20V-ZOT5-1-Me_v2_24%20h.acs?download=1"
+    },
+    {
+     "name": "Annexin V-ZOT5-1-Me_v2_4 h.acs",
+     "format": "acs",
+     "bytes": 4373476,
+     "md5": "e401d77f754659c8dcb8ab98207b235b",
+     "url": "https://zenodo.org/records/16272119/files/Annexin%20V-ZOT5-1-Me_v2_4%20h.acs?download=1"
+    }
+   ]
+  },
+  {
+   "id": "acs-flowjo-many-workspaces",
+   "title": "Polymersomes-mediated delivery of CSF1R inhibitor to tumor associated macrophages promotes M2 to M1-like macrophage repolarization",
+   "vendor": "FlowJo",
+   "instrument": "not recorded",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.5895076",
+   "landing": "https://zenodo.org/records/5895076",
+   "notes": "50 WSP revisions and 22 FCS in one ACS: a reader must let the user choose.",
+   "files": [
+    {
+     "name": "Figure1_Exp8_uptake_ copy.acs",
+     "format": "acs",
+     "bytes": 46994020,
+     "md5": "cdd8fff81a760ab806af9f60911ac45e",
+     "url": "https://zenodo.org/records/5895076/files/Figure1_Exp8_uptake_%20copy.acs?download=1"
+    }
+   ]
+  },
+  {
+   "id": "acs-flowjo-two-workspaces",
+   "title": "Prolonged immune alteration following resolution of acute inflammation in humans",
+   "vendor": "FlowJo",
+   "instrument": "not recorded",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.1371/journal.pone.0186964",
+   "landing": "https://zenodo.org/records/10532531",
+   "notes": "Two WSP files plus gate XML in one ACS.",
+   "files": [
+    {
+     "name": "Flow D17.acs",
+     "format": "acs",
+     "bytes": 7584399,
+     "md5": "28a7cadfd241771053d3f592d2d08bdb",
+     "url": "https://zenodo.org/records/10532531/files/Flow%20D17.acs?download=1"
+    }
+   ]
+  },
+  {
+   "id": "acs-flowjo-derived-table",
+   "title": "FACS data from \"Molecular profiling of osteoprogenitor cells reveals FOS as a master regulator of bone non-union\"",
+   "vendor": "FlowJo",
+   "instrument": "not recorded",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.7849046",
+   "landing": "https://zenodo.org/records/7849046",
+   "notes": "ACS with a tSNE/ subfolder holding derived FCS and CSV.",
+   "files": [
+    {
+     "name": "Flowcytometry data_La Manna et al 2023.acs",
+     "format": "acs",
+     "bytes": 46399547,
+     "md5": "e09d5223649c8fd770371cc68d28fd0d",
+     "url": "https://zenodo.org/records/7849046/files/Flowcytometry%20data_La%20Manna%20et%20al%202023.acs?download=1"
+    }
+   ]
+  },
+  {
+   "id": "xit-cytexpert-with-fcs",
+   "title": "Cyprinid herpesvirus 3 was not replicate in EPC cells but mediated cell cycle arrest in the S phase",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX (CytExpert)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.17471786",
+   "landing": "https://zenodo.org/records/17471786",
+   "notes": "CytExpert experiment and its FCS files. XIT is .NET BinaryFormatter data: parse the record stream (MS-NRBF), never deserialize it.",
+   "files": [
+    {
+     "name": "Exp_20230920_1.xit",
+     "format": "xit",
+     "bytes": 90730,
+     "md5": "7ce79bf08fee674d9128ad924a16448d",
+     "url": "https://zenodo.org/records/17471786/files/Exp_20230920_1.xit?download=1"
+    },
+    {
+     "name": "1.fcs",
+     "format": "fcs",
+     "bytes": 639560,
+     "md5": "f5ad242ab6ba78c2894042d4bccef0ed",
+     "url": "https://zenodo.org/records/17471786/files/1.fcs?download=1",
+     "cyt": "CytoFLEX"
+    },
+    {
+     "name": "2.fcs",
+     "format": "fcs",
+     "bytes": 695016,
+     "md5": "d4d502482cbd785e0723c4a3f75e083f",
+     "url": "https://zenodo.org/records/17471786/files/2.fcs?download=1",
+     "cyt": "CytoFLEX"
+    },
+    {
+     "name": "3.fcs",
+     "format": "fcs",
+     "bytes": 886952,
+     "md5": "ebbbdb1e13d7339a10033b3ea93e064e",
+     "url": "https://zenodo.org/records/17471786/files/3.fcs?download=1",
+     "cyt": "CytoFLEX"
+    },
+    {
+     "name": "4.fcs",
+     "format": "fcs",
+     "bytes": 414152,
+     "md5": "e871e1fa23531f442351f3ada6123485",
+     "url": "https://zenodo.org/records/17471786/files/4.fcs?download=1",
+     "cyt": "CytoFLEX"
+    },
+    {
+     "name": "5.fcs",
+     "format": "fcs",
+     "bytes": 495720,
+     "md5": "ed46fc19b37bd814f4e25e60a2a8d278",
+     "url": "https://zenodo.org/records/17471786/files/5.fcs?download=1",
+     "cyt": "CytoFLEX"
+    }
+   ]
+  },
+  {
+   "id": "xit-cytexpert-dendritic",
+   "title": "Dataset for the manuscript  \"Dendritic cells under the control of the preimplantation embryo secretome: an in vitro study published in Reproductive Biology and Endocrinology; Raw date for each figure was uploaded.  The corresponding publication was uploaded as pdf file.",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX (CytExpert)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.14246044",
+   "landing": "https://zenodo.org/records/14246044",
+   "notes": "Three related XIT experiments.",
+   "files": [
+    {
+     "name": "DCmat_5Ctest1_DR86SIGN8380.xit",
+     "format": "xit",
+     "bytes": 205895,
+     "md5": "657c6ad4c2de3e68cf28e8fcf173c179",
+     "url": "https://zenodo.org/records/14246044/files/DCmat_5Ctest1_DR86SIGN8380.xit?download=1"
+    },
+    {
+     "name": "DCmat_5Ctest2_DR86SIGN8380.xit",
+     "format": "xit",
+     "bytes": 218121,
+     "md5": "788ccaaab7e8c0d3fa807403e1a1e85a",
+     "url": "https://zenodo.org/records/14246044/files/DCmat_5Ctest2_DR86SIGN8380.xit?download=1"
+    },
+    {
+     "name": "DCmat_5Ctest_DR86SIGN8380.xit",
+     "format": "xit",
+     "bytes": 240701,
+     "md5": "0612949d605af27ac74e7c6d9507387b",
+     "url": "https://zenodo.org/records/14246044/files/DCmat_5Ctest_DR86SIGN8380.xit?download=1"
+    }
+   ]
+  },
+  {
+   "id": "xit-cytexpert-alt-assembly",
+   "title": "p38 Mitogen-Activated Protein Kinase Inhibition of Mesenchymal Transdifferentiated Tumor Cells in Head and Neck Squamous Cell Carcinoma.",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX (CytExpert)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.14513342",
+   "landing": "https://zenodo.org/records/14513342",
+   "notes": "First assembly record differs from the other XIT sources, so likely a different CytExpert version.",
+   "files": [
+    {
+     "name": "030423_SCC-25_Sensitizer_experiment.xit",
+     "format": "xit",
+     "bytes": 224421,
+     "md5": "64db3302e9cc5a0cf4378f2db6066e4b",
+     "url": "https://zenodo.org/records/14513342/files/030423_SCC-25_Sensitizer_experiment.xit?download=1"
+    },
+    {
+     "name": "final_250723_Rali_TGF-combined-two cycles_for cell cycle eval.xit",
+     "format": "xit",
+     "bytes": 230958,
+     "md5": "c420c5e48591bb759bc0533f55b49ed8",
+     "url": "https://zenodo.org/records/14513342/files/final_250723_Rali_TGF-combined-two%20cycles_for%20cell%20cycle%20eval.xit?download=1"
+    },
+    {
+     "name": "130723-SCC-25_Annexin_Podoplanin-2 cycles-SB-low-TGF.xit",
+     "format": "xit",
+     "bytes": 232134,
+     "md5": "317f00ebd60385d03f29b6b7dfaa4abf",
+     "url": "https://zenodo.org/records/14513342/files/130723-SCC-25_Annexin_Podoplanin-2%20cycles-SB-low-TGF.xit?download=1"
+    },
+    {
+     "name": "270322_PODO_Annexin_FACS_Exp_Cisp_2_Cycl_SB_SCC25.xit",
+     "format": "xit",
+     "bytes": 312316,
+     "md5": "6270fb5fadc44819f0b7ba23e200fb5a",
+     "url": "https://zenodo.org/records/14513342/files/270322_PODO_Annexin_FACS_Exp_Cisp_2_Cycl_SB_SCC25.xit?download=1"
+    }
+   ]
+  },
+  {
+   "id": "xit-cytexpert-single",
+   "title": "Sleep Deprivation Exacerbates Periodontitis via Vascular-immune Dysfunction",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX (CytExpert)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.19043056",
+   "landing": "https://zenodo.org/records/19043056",
+   "notes": "Single experiment; references CD11b, CD45 and CD63 tubes.",
+   "files": [
+    {
+     "name": "FCM.xit",
+     "format": "xit",
+     "bytes": 348543,
+     "md5": "6ee7f3f726f8633146e9d2eaeeaea590",
+     "url": "https://zenodo.org/records/19043056/files/FCM.xit?download=1"
+    }
+   ]
+  },
+  {
+   "id": "mqd-macsquant-macrophage",
+   "title": "Dual CSF1R inhibition and CD40 activation demonstrates anti-tumor activity in a 3D macrophage- HER2+ breast cancer spheroid model",
+   "vendor": "Miltenyi Biotec",
+   "instrument": "MACSQuant Analyzer 10",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.7607772",
+   "landing": "https://zenodo.org/records/7607772",
+   "notes": "Native MQD3.1, not FCS, though its keyword text is FCS-like.",
+   "files": [
+    {
+     "name": "MR_2022-03-18_2_CompCD206_Exp2_.0001.mqd",
+     "format": "mqd",
+     "bytes": 633093,
+     "md5": "630b7d2e02a20d8fe6ab7974b17d4d7f",
+     "url": "https://zenodo.org/records/7607772/files/MR_2022-03-18_2_CompCD206_Exp2_.0001.mqd?download=1",
+     "cyt": "MACSQuant Analyzer 10,2.11.1907.19925"
+    },
+    {
+     "name": "MR_2022-03-26_Exp1_Comb0.5_.0001.mqd",
+     "format": "mqd",
+     "bytes": 634407,
+     "md5": "beb6ceaeac73fbecc32ed8ed2c7dddb6",
+     "url": "https://zenodo.org/records/7607772/files/MR_2022-03-26_Exp1_Comb0.5_.0001.mqd?download=1",
+     "cyt": "MACSQuant Analyzer 10,2.11.1907.19925"
+    }
+   ]
+  },
+  {
+   "id": "mqd-macsquant-lysosome",
+   "title": "Cell-Type Resolved Protein Atlas of Brain Lysosomes Identifies SLC45A1-Associated Disease as a Lysosomal Disorder_LAMP1_Flow_SH-SY5Y_Ghoochani A, Heiby J, et al,. 2025",
+   "vendor": "Miltenyi Biotec",
+   "instrument": "MACSQuant Analyzer 10",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.15838301",
+   "landing": "https://zenodo.org/records/15838301",
+   "notes": "MQD3.1 from a later MACSQuantify build (2.13.2).",
+   "files": [
+    {
+     "name": "AGH2022-07-07_lamp1_KO_serum starved.0021.mqd",
+     "format": "mqd",
+     "bytes": 1796398,
+     "md5": "2ea68deadd1a3581beb50d7c580a5541",
+     "url": "https://zenodo.org/records/15838301/files/AGH2022-07-07_lamp1_KO_serum%20starved.0021.mqd?download=1",
+     "cyt": "MACSQuant Analyzer 10,2.13.2+136.ga72c7867"
+    },
+    {
+     "name": "AGH2022-07-07_lamp1_WT_serum starved.0022.mqd",
+     "format": "mqd",
+     "bytes": 1804584,
+     "md5": "b30e1b0e97a6403b825b9ece493c343c",
+     "url": "https://zenodo.org/records/15838301/files/AGH2022-07-07_lamp1_WT_serum%20starved.0022.mqd?download=1",
+     "cyt": "MACSQuant Analyzer 10,2.13.2+136.ga72c7867"
+    }
+   ]
+  },
+  {
+   "id": "wtml-spectroflo",
+   "title": "Dual CSF1R inhibition and CD40 activation demonstrates anti-tumor activity in a 3D macrophage- HER2+ breast cancer spheroid model",
+   "vendor": "Cytek",
+   "instrument": "Aurora (SpectroFlo)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.7607772",
+   "landing": "https://zenodo.org/records/7607772",
+   "notes": "SpectroFlo worksheet template.",
+   "files": [
+    {
+     "name": "MRP_20220701_Exp11_Edu_Comb7d-Unmixed.WTML",
+     "format": "wtml",
+     "bytes": 12083,
+     "md5": "fef033cbe4e3c931cb85303103abbb4c",
+     "url": "https://zenodo.org/records/7607772/files/MRP_20220701_Exp11_Edu_Comb7d-Unmixed.WTML?download=1"
+    }
+   ]
+  },
+  {
+   "id": "c6-accuri-workspace",
+   "title": "Data from: Development and evaluation of a fluorescent antibody-drug conjugate for molecular imaging and targeted therapy of pancreatic cancer",
+   "vendor": "BD",
+   "instrument": "Accuri C6 (CFlow)",
+   "licence": "CC0-1.0",
+   "rights": "open-data-licence",
+   "doi": "10.5061/dryad.6j018",
+   "landing": "https://zenodo.org/records/4972042",
+   "notes": "CFlow .c6: a ZIP of FCS wells plus gate/plot definitions.",
+   "files": [
+    {
+     "name": "In Vitro Fluorescent Evaluation - HepG2 Flow Data.c6",
+     "format": "c6",
+     "bytes": 16848987,
+     "md5": "5688fcdeea3119ff872da8603b6c8110",
+     "url": "https://zenodo.org/records/4972042/files/In%20Vitro%20Fluorescent%20Evaluation%20-%20HepG2%20Flow%20Data.c6?download=1"
+    }
+   ]
+  },
+  {
+   "id": "lmd-gallios-sperm-chromatin",
+   "title": "Dataset for Evaluation of a novel microfluidic chip-like device for purifying bovine frozen-thawed semen for in vitro fertilization",
+   "vendor": "Beckman Coulter",
+   "instrument": "Gallios",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.8089418",
+   "landing": "https://zenodo.org/records/8089418",
+   "notes": "Uniform small LMD runs; 36 in the record.",
+   "files": [
+    {
+     "name": "SCSA_Bull1_frozenthawed_00038635 2022-08-23 1207.LMD",
+     "format": "lmd",
+     "bytes": 823699,
+     "md5": "f8234f2e00662632da25e4285d2a64be",
+     "url": "https://zenodo.org/records/8089418/files/SCSA_Bull1_frozenthawed_00038635%202022-08-23%201207.LMD?download=1",
+     "cyt": "Gallios"
+    },
+    {
+     "name": "SCSA_Bull1_frozenthawed_00038636 2022-08-23 1211.LMD",
+     "format": "lmd",
+     "bytes": 823697,
+     "md5": "5e60233f92e998e86ec81a3c2b6dfd20",
+     "url": "https://zenodo.org/records/8089418/files/SCSA_Bull1_frozenthawed_00038636%202022-08-23%201211.LMD?download=1",
+     "cyt": "Gallios"
+    }
+   ]
+  },
+  {
+   "id": "lmd-navios-platelets",
+   "title": "Mitochondrial respiration of platelets: comparison of isolation methods",
+   "vendor": "Beckman Coulter",
+   "instrument": "Navios",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.5482452",
+   "landing": "https://zenodo.org/records/5482452",
+   "notes": "Small LMD files.",
+   "files": [
+    {
+     "name": "2C_62P-F_4 22 PATIENT 23 CENTRIFUGA TROMBOCYTY 00017883 398.LMD",
+     "format": "lmd",
+     "bytes": 155608,
+     "md5": "fc5df8b7515980a45baa20af3d784aaa",
+     "url": "https://zenodo.org/records/5482452/files/2C_62P-F_4%2022%20PATIENT%2023%20CENTRIFUGA%20TROMBOCYTY%2000017883%20398.LMD?download=1",
+     "cyt": "Navios"
+    },
+    {
+     "name": "2C_63-F_41 2 PATIENT 10 C vak TROMBOCYTY 00014809 242.LMD",
+     "format": "lmd",
+     "bytes": 219093,
+     "md5": "672d51746e648ebfc704457f4c1147ce",
+     "url": "https://zenodo.org/records/5482452/files/2C_63-F_41%202%20PATIENT%2010%20C%20vak%20TROMBOCYTY%2000014809%20242.LMD?download=1",
+     "cyt": "Navios"
+    }
+   ]
+  },
+  {
+   "id": "lmd-gallios-small",
+   "title": "Raw Flow Cytometry Data (.LMD) of Derivation of equine mesenchymal stem/stromal cells from induced pluripotent stem cells via the neural crest pathway and characterisation by immunophenotype and tri-lineage differentiation PAPER",
+   "vendor": "Beckman Coulter",
+   "instrument": "Gallios",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.20040545",
+   "landing": "https://zenodo.org/records/20040545",
+   "notes": "Small LMD files.",
+   "files": [
+    {
+     "name": "FD6 CD90 (FL2).LMD",
+     "format": "lmd",
+     "bytes": 209740,
+     "md5": "f1b3405c2f2eb3d5c3d3ff2c51eefad9",
+     "url": "https://zenodo.org/records/20040545/files/FD6%20CD90%20%28FL2%29.LMD?download=1",
+     "cyt": "Gallios"
+    },
+    {
+     "name": "FD6 unstained (GD, FL9).LMD",
+     "format": "lmd",
+     "bytes": 210852,
+     "md5": "41c9221e7869908d7a9b4642d991527c",
+     "url": "https://zenodo.org/records/20040545/files/FD6%20unstained%20%28GD%2C%20FL9%29.LMD?download=1",
+     "cyt": "Gallios"
+    }
+   ]
+  },
+  {
+   "id": "wspt-flowjo-template",
+   "title": "Project Data TERRA and Telomeres",
+   "vendor": "FlowJo",
+   "instrument": "FlowJo 10",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.11068085",
+   "landing": "https://zenodo.org/records/11068085",
+   "notes": "FlowJo template: gates with no samples attached.",
+   "files": [
+    {
+     "name": "16-May-2022temp.wspt",
+     "format": "wspt",
+     "bytes": 34682,
+     "md5": "411462082e704df91584b508234e919f",
+     "url": "https://zenodo.org/records/11068085/files/16-May-2022temp.wspt?download=1"
+    }
+   ]
+  },
+  {
+   "id": "wspt-flowjo-template-2",
+   "title": "CyaA blocks M-CSF triggered upregulation of iron acquisition receptors on monocytes",
+   "vendor": "FlowJo",
+   "instrument": "FlowJo 10",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.14865366",
+   "landing": "https://zenodo.org/records/14865366",
+   "notes": "Second FlowJo template.",
+   "files": [
+    {
+     "name": "template different cal+ cells gating.wspt",
+     "format": "wspt",
+     "bytes": 117811,
+     "md5": "31a75456f0fecc8b1be80070b2234403",
+     "url": "https://zenodo.org/records/14865366/files/template%20different%20cal%2B%20cells%20gating.wspt?download=1"
+    }
+   ]
+  },
+  {
+   "id": "wsp-attune-experiment",
+   "title": "Tmem119 IAB flow cytometry dataset",
+   "vendor": "Thermo Fisher",
+   "instrument": "Attune NxT",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.7352402",
+   "landing": "https://zenodo.org/records/7352402",
+   "notes": "WSP with part of its FCS set; the other samples stay unresolved unless fetched from the record.",
+   "files": [
+    {
+     "name": "TMEM IAB Flox flow 10-Jan-2022.wsp",
+     "format": "wsp",
+     "bytes": 1171211,
+     "md5": "ef662296e85d14699ba1175aed77e819",
+     "url": "https://zenodo.org/records/7352402/files/TMEM%20IAB%20Flox%20flow%2010-Jan-2022.wsp?download=1"
+    },
+    {
+     "name": "Tmem119 x IAB AAV NJG 1.6.22_Compensation_BL1-A.fcs",
+     "format": "fcs",
+     "bytes": 9608192,
+     "md5": "fc32caca362d0eab3710a15079e30da6",
+     "url": "https://zenodo.org/records/7352402/files/Tmem119%20x%20IAB%20AAV%20NJG%201.6.22_Compensation_BL1-A.fcs?download=1",
+     "cyt": "4486521 Attune NxT Acoustic Focusing Cytometer (Lasers: BRVY)"
+    },
+    {
+     "name": "Tmem119 x IAB AAV NJG 1.6.22_Compensation_BL3-A.fcs",
+     "format": "fcs",
+     "bytes": 7889536,
+     "md5": "cae7aba4d96bbe0cb659b1912a63e602",
+     "url": "https://zenodo.org/records/7352402/files/Tmem119%20x%20IAB%20AAV%20NJG%201.6.22_Compensation_BL3-A.fcs?download=1",
+     "cyt": "4486521 Attune NxT Acoustic Focusing Cytometer (Lasers: BRVY)"
+    },
+    {
+     "name": "Tmem119 x IAB AAV NJG 1.6.22_Compensation_RL1-A.fcs",
+     "format": "fcs",
+     "bytes": 9608192,
+     "md5": "37f3aa0202083344b5ac827dab36a08d",
+     "url": "https://zenodo.org/records/7352402/files/Tmem119%20x%20IAB%20AAV%20NJG%201.6.22_Compensation_RL1-A.fcs?download=1",
+     "cyt": "4486521 Attune NxT Acoustic Focusing Cytometer (Lasers: BRVY)"
+    }
+   ]
+  },
+  {
+   "id": "imagestream-triplet",
+   "title": "ImageStream Data of Blastocystis Subtypes",
+   "vendor": "Cytek Amnis",
+   "instrument": "ImageStream",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.32605",
+   "landing": "https://zenodo.org/records/32605",
+   "notes": "Raw (RIF), compensated (CIF) and analysis (DAF) files of one run. CIF here is imaging, not crystallography.",
+   "files": [
+    {
+     "name": "ST4_Fixed_Stained_9.rif",
+     "format": "rif",
+     "bytes": 30985788,
+     "md5": "72d0e4ddcaeda54f73e216d44365a2ae",
+     "url": "https://zenodo.org/records/32605/files/ST4_Fixed_Stained_9.rif?download=1"
+    },
+    {
+     "name": "ST4_Fixed_Stained_9.cif",
+     "format": "cif",
+     "bytes": 25925965,
+     "md5": "c223b3df504648186ea412c6b8808220",
+     "url": "https://zenodo.org/records/32605/files/ST4_Fixed_Stained_9.cif?download=1"
+    },
+    {
+     "name": "ST4_Fixed_Stained_9.daf",
+     "format": "daf",
+     "bytes": 4369052,
+     "md5": "83ac3d85d8e0626bf0ee1741dfab51b2",
+     "url": "https://zenodo.org/records/32605/files/ST4_Fixed_Stained_9.daf?download=1"
+    }
+   ]
+  },
+  {
+   "id": "imagestream-rif",
+   "title": "Image cytometry data underlying Figure 2h-j of \"Dnmt1 mediates epigenetic restriction of invasive traits in clonal crayfish\"",
+   "vendor": "Cytek Amnis",
+   "instrument": "ImageStream",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.18771566",
+   "landing": "https://zenodo.org/records/18771566",
+   "notes": "Small raw image file.",
+   "files": [
+    {
+     "name": "GFP_D.rif",
+     "format": "rif",
+     "bytes": 19438433,
+     "md5": "7a89ecf77a3b49039ebc6b8840fffd26",
+     "url": "https://zenodo.org/records/18771566/files/GFP_D.rif?download=1"
+    }
+   ]
+  },
+  {
+   "id": "fcs-aurora-controls",
+   "title": "CCL5 exposure in human iPSC-derived bone marrow organoids (Stem Cell Reports 2026;21(8):103014)",
+   "vendor": "Cytek",
+   "instrument": "Aurora",
+   "licence": "CC0-1.0",
+   "rights": "open-data-licence",
+   "doi": "10.1016/j.stemcr.2026.103014",
+   "landing": "https://zenodo.org/records/22783306",
+   "notes": "SpectroFlo 3.1 bead reference controls.",
+   "files": [
+    {
+     "name": "unmixed_reference_control_BV785-Beads-6.fcs",
+     "format": "fcs",
+     "bytes": 177640,
+     "md5": "6038af6278adc687aec2c92271ccfe08",
+     "url": "https://zenodo.org/records/22783306/files/unmixed_reference_control_BV785-Beads-6.fcs?download=1",
+     "cyt": "Aurora"
+    },
+    {
+     "name": "unmixed_reference_control_FITC-Beads-7.fcs",
+     "format": "fcs",
+     "bytes": 181860,
+     "md5": "a2d009d8c74ee25683959347d697c4c1",
+     "url": "https://zenodo.org/records/22783306/files/unmixed_reference_control_FITC-Beads-7.fcs?download=1",
+     "cyt": "Aurora"
+    },
+    {
+     "name": "unmixed_reference_control_BV650-Beads-4.fcs",
+     "format": "fcs",
+     "bytes": 190312,
+     "md5": "07b99fb27eaf8a1c9297c698750e78dc",
+     "url": "https://zenodo.org/records/22783306/files/unmixed_reference_control_BV650-Beads-4.fcs?download=1",
+     "cyt": "Aurora"
+    }
+   ]
+  },
+  {
+   "id": "fcs-aurora-evo",
+   "title": "A 32-color spectral flow cytometry panel to characterize immune landscape between mucosal lymphocytes and tumor-Infiltrating lymphocytes in human colorectal cancer",
+   "vendor": "Cytek",
+   "instrument": "Aurora Evo",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.21643327",
+   "landing": "https://zenodo.org/records/21643327",
+   "notes": "SpectroFlo 4; 32-colour panel.",
+   "files": [
+    {
+     "name": "Negative_1 (Beads).fcs",
+     "format": "fcs",
+     "bytes": 809729,
+     "md5": "8906275f1b37c8380821669e6cc2f42c",
+     "url": "https://zenodo.org/records/21643327/files/Negative_1%20%28Beads%29.fcs?download=1",
+     "cyt": "Aurora-Evo"
+    }
+   ]
+  },
+  {
+   "id": "fcs-attune-nxt",
+   "title": "Aeromonas jandaei and E. coli co-aggregation FACS analysis",
+   "vendor": "Thermo Fisher",
+   "instrument": "Attune NxT",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.24189631",
+   "landing": "https://zenodo.org/records/24189631",
+   "notes": "FCS3.1.",
+   "files": [
+    {
+     "name": "Exp3_smp1_lapAj.fcs",
+     "format": "fcs",
+     "bytes": 5208192,
+     "md5": "67a0da41867c5aa55696ac5a03473099",
+     "url": "https://zenodo.org/records/24189631/files/Exp3_smp1_lapAj.fcs?download=1",
+     "cyt": "4486521 Attune NxT Acoustic Focusing Cytometer (Lasers: BRVY)"
+    }
+   ]
+  },
+  {
+   "id": "fcs-lyric",
+   "title": "Application of EGFP-scFv for Dengue Virus Detection by Flow Cytometry",
+   "vendor": "BD",
+   "instrument": "FACSLyric",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.17222100",
+   "landing": "https://zenodo.org/records/17222100",
+   "notes": "FCS3.1 from FACSuite.",
+   "files": [
+    {
+     "name": "20250409_Mock_4G2_340.fcs",
+     "format": "fcs",
+     "bytes": 116372,
+     "md5": "868e4ed7b20ff4c138a95558c25f331c",
+     "url": "https://zenodo.org/records/17222100/files/20250409_Mock_4G2_340.fcs?download=1",
+     "cyt": "BD FACSLyric"
+    },
+    {
+     "name": "20250409_Mock_4G2_T1_340.fcs",
+     "format": "fcs",
+     "bytes": 369068,
+     "md5": "5f09ccd91015205de245c4768d772471",
+     "url": "https://zenodo.org/records/17222100/files/20250409_Mock_4G2_T1_340.fcs?download=1",
+     "cyt": "BD FACSLyric"
+    }
+   ]
+  },
+  {
+   "id": "fcs-symphony",
+   "title": "PanelGuide",
+   "vendor": "BD",
+   "instrument": "FACSymphony",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.18985327",
+   "landing": "https://zenodo.org/records/18985327",
+   "notes": "FCS3.1.",
+   "files": [
+    {
+     "name": "Comps_APC R660.fcs",
+     "format": "fcs",
+     "bytes": 1032433,
+     "md5": "9d75648e4d720cbc167bb60918ec43e2",
+     "url": "https://zenodo.org/records/18985327/files/Comps_APC%20R660.fcs?download=1",
+     "cyt": "FACSymphony Analyzer"
+    }
+   ]
+  },
+  {
+   "id": "fcs-canto",
+   "title": "Immunomodulatory effects of dental pulp stem cells on lymphocytes and monocytes from patients with rheumatoid arthritis  Part 2",
+   "vendor": "BD",
+   "instrument": "FACSCanto II",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.15090064",
+   "landing": "https://zenodo.org/records/15090064",
+   "notes": "FCS3.0 from FACSDiva.",
+   "files": [
+    {
+     "name": "Esp9_Tube 9 DPSC Fixed Blank.fcs",
+     "format": "fcs",
+     "bytes": 81374,
+     "md5": "31c723ce192708a0b4f3675617f0b9de",
+     "url": "https://zenodo.org/records/15090064/files/Esp9_Tube%209%20DPSC%20Fixed%20Blank.fcs?download=1",
+     "cyt": "FACSCantoII"
+    },
+    {
+     "name": "Esp10_pz11_Tube 24 DPSC + Lympho CD3CD28 Mix2.fcs",
+     "format": "fcs",
+     "bytes": 124076,
+     "md5": "cde09fe77ff8a70a14e0ae09570af870",
+     "url": "https://zenodo.org/records/15090064/files/Esp10_pz11_Tube%2024%20DPSC%20%2B%20Lympho%20CD3CD28%20Mix2.fcs?download=1",
+     "cyt": null
+    }
+   ]
+  },
+  {
+   "id": "fcs-cytoflex",
+   "title": "Microalgal Colony Blot: a simple and rapid method for direct detection of recombinant protein production in microalgae colonies",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.18439538",
+   "landing": "https://zenodo.org/records/18439538",
+   "notes": "FCS3.0 export.",
+   "files": [
+    {
+     "name": "M1.fcs",
+     "format": "fcs",
+     "bytes": 967488,
+     "md5": "d71d0f6147e7a9ec19cc5659d266f9ff",
+     "url": "https://zenodo.org/records/18439538/files/M1.fcs?download=1",
+     "cyt": "CytoFLEX"
+    },
+    {
+     "name": "H2.fcs",
+     "format": "fcs",
+     "bytes": 1037824,
+     "md5": "1298890f0ce1fef665e1dc92ef08b835",
+     "url": "https://zenodo.org/records/18439538/files/H2.fcs?download=1",
+     "cyt": "CytoFLEX"
+    }
+   ]
+  },
+  {
+   "id": "fcs-cytoflex-lx",
+   "title": "Spillover inverts a ratio-normalised viability readout in yeast flow cytometry - BG10RFP",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX LX",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.23854521",
+   "landing": "https://zenodo.org/records/23854521",
+   "notes": "FCS3.0 export.",
+   "files": [
+    {
+     "name": "Unstained_100.fcs",
+     "format": "fcs",
+     "bytes": 3548664,
+     "md5": "98df9bea227355154f4c788efe225e6b",
+     "url": "https://zenodo.org/records/23854521/files/Unstained_100.fcs?download=1",
+     "cyt": "CytoFLEX LX"
+    }
+   ]
+  },
+  {
+   "id": "fcs-penteon",
+   "title": "A 24 colour-panel to functionally characterise energy metabolism from peripheral blood mononuclear cells by advanced flow cytometry",
+   "vendor": "Agilent",
+   "instrument": "NovoCyte Penteon",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.15350040",
+   "landing": "https://zenodo.org/records/15350040",
+   "notes": "FCS3.1 compensation controls.",
+   "files": [
+    {
+     "name": "Scenith_05062024_Compensation Specimen_B4_UV667 BUV661 - CRTh2_20240521.fcs",
+     "format": "fcs",
+     "bytes": 114115,
+     "md5": "5f391b1679b7b20e065308e649de53a6",
+     "url": "https://zenodo.org/records/15350040/files/Scenith_05062024_Compensation%20Specimen_B4_UV667%20BUV661%20-%20CRTh2_20240521.fcs?download=1",
+     "cyt": "NovoCyte Penteon"
+    },
+    {
+     "name": "Scenith_05062024_Compensation Specimen_C1_V667 BV650 - CD28_20240521.fcs",
+     "format": "fcs",
+     "bytes": 126216,
+     "md5": "176043232047c5ab8fc58e1d33d1341d",
+     "url": "https://zenodo.org/records/15350040/files/Scenith_05062024_Compensation%20Specimen_C1_V667%20BV650%20-%20CD28_20240521.fcs?download=1",
+     "cyt": "NovoCyte Penteon"
+    }
+   ]
+  },
+  {
+   "id": "fcs-cytof1",
+   "title": "CyTOF test data for BinaryClust2",
+   "vendor": "Standard BioTools",
+   "instrument": "CyTOF (software 1.0.0)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.7982165",
+   "landing": "https://zenodo.org/records/7982165",
+   "notes": "Mass cytometry, early software.",
+   "files": [
+    {
+     "name": "JY_JAK2.fcs",
+     "format": "fcs",
+     "bytes": 307609,
+     "md5": "c4b1cc28582f120a6ea5fef2a6cffe72",
+     "url": "https://zenodo.org/records/7982165/files/JY_JAK2.fcs?download=1",
+     "cyt": "DVSSCIENCES-CYTOF-1.0.0"
+    }
+   ]
+  },
+  {
+   "id": "fcs-cytof2",
+   "title": "CyTOF",
+   "vendor": "Standard BioTools",
+   "instrument": "CyTOF (software 7.0.5189)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.13773748",
+   "landing": "https://zenodo.org/records/13773748",
+   "notes": "Mass cytometry.",
+   "files": [
+    {
+     "name": "HAGE4.fcs",
+     "format": "fcs",
+     "bytes": 397246,
+     "md5": "792b2f2379712cfe9d3906abf2d7598d",
+     "url": "https://zenodo.org/records/13773748/files/HAGE4.fcs?download=1",
+     "cyt": "DVSSCIENCES-FLUIDIGM-CYTOF-7.0.5189"
+    }
+   ]
+  },
+  {
+   "id": "fcs-cytof3",
+   "title": "Data Set of CyTOF Protocol for Live Cell Barcoding and Immunophenotyping of Human Hematological Malignancies",
+   "vendor": "Standard BioTools",
+   "instrument": "CyTOF (software 7.0.8493)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.20046564",
+   "landing": "https://zenodo.org/records/20046564",
+   "notes": "Mass cytometry in FCS3.1, unlike the others.",
+   "files": [
+    {
+     "name": "Manual_barcode_removed_sample3.fcs",
+     "format": "fcs",
+     "bytes": 122661,
+     "md5": "bc0ee115e3d3d7b328cba8c645880086",
+     "url": "https://zenodo.org/records/20046564/files/Manual_barcode_removed_sample3.fcs?download=1",
+     "cyt": "DVSSCIENCES-FLUIDIGM-CYTOF-7.0.8493"
+    }
+   ]
+  },
+  {
+   "id": "fcs-imagestream",
+   "title": "Imaging cytometry data supporting Cleanet manuscript",
+   "vendor": "Cytek Amnis",
+   "instrument": "ImageStream",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.15726118",
+   "landing": "https://zenodo.org/records/15726118",
+   "notes": "FCS export of imaging features.",
+   "files": [
+    {
+     "name": "No ab 2_3.fcs",
+     "format": "fcs",
+     "bytes": 5144057,
+     "md5": "1f38f2ead6867977591bac3331bfa0aa",
+     "url": "https://zenodo.org/records/15726118/files/No%20ab%202_3.fcs?download=1",
+     "cyt": "Image Stream"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-accuri-c6",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "BD",
+   "instrument": "Accuri C6",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Accuri - C6.fcs",
+     "format": "fcs",
+     "bytes": 3399976,
+     "sha256": "3b901ec60e262073d8161e8c55dd2046ce16cb8346d6ac32fee3d4c701366531",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Accuri%20-%20C6.fcs",
+     "cyt": "Accuri C6"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-attune",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Thermo Fisher",
+   "instrument": "Attune",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Applied Biosystems - Attune.fcs",
+     "format": "fcs",
+     "bytes": 2309859,
+     "sha256": "d50121973030fe3aff3c605b5d20f841d86388dca949808099c0e70362d86bcb",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Applied%20Biosystems%20-%20Attune.fcs",
+     "cyt": "Attune Cytometric Software v1.0"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-facsaria-ii",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "BD",
+   "instrument": "FACSAria II",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "BD - FACS Aria II.fcs",
+     "format": "fcs",
+     "bytes": 5603497,
+     "sha256": "8470547f7bd786b66bdf97f06d766b7a9b1c8d399755e1679f998cd351bf1e9d",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/BD%20-%20FACS%20Aria%20II.fcs",
+     "cyt": "FACSAriaII"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-cyan",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Beckman Coulter",
+   "instrument": "CyAn",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Beckman Coulter - Cyan.fcs",
+     "format": "fcs",
+     "bytes": 143638,
+     "sha256": "b71fb0deaa0ada056a914c43d612cca7d47697d6fddf40cae3eecaad14c7a88c",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Beckman%20Coulter%20-%20Cyan.fcs",
+     "cyt": "CyAn offline"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-cytomics-fc500",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Beckman Coulter",
+   "instrument": "Cytomics FC500",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Beckman Coulter - Cytomics FC500.LMD",
+     "format": "lmd",
+     "bytes": 1140216,
+     "sha256": "b08bc6dc87f69e7a00b2df1920867760eb86ba9176a598c702f935593752f723",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Beckman%20Coulter%20-%20Cytomics%20FC500.LMD",
+     "cyt": "Cytomics FC 500"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-gallios",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Beckman Coulter",
+   "instrument": "Gallios",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Beckman Coulter - Gallios.LMD",
+     "format": "lmd",
+     "bytes": 884668,
+     "sha256": "0f68958a8b5913c31a24611e03ee809203381febbab3ef710224dfb944708011",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Beckman%20Coulter%20-%20Gallios.LMD",
+     "cyt": "Gallios"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-moflo-astrios",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Beckman Coulter",
+   "instrument": "MoFlo Astrios",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Beckman Coulter - MoFlo Astrios - linear settings.fcs",
+     "format": "fcs",
+     "bytes": 2185400,
+     "sha256": "372670f5036a781d51f2accf4f7fe1ee1e3fe999b3c6620c1927597227dc0426",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Beckman%20Coulter%20-%20MoFlo%20Astrios%20-%20linear%20settings.fcs",
+     "cyt": "MoFlo Astrios"
+    },
+    {
+     "name": "Beckman Coulter - MoFlo Astrios - log settings.fcs",
+     "format": "fcs",
+     "bytes": 2113425,
+     "sha256": "384f82ac7db1069ffdb8a80159c4628f3ed7094e6893c3acc324fcd5fa2bb0b4",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Beckman%20Coulter%20-%20MoFlo%20Astrios%20-%20log%20settings.fcs",
+     "cyt": "MoFlo Astrios"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-moflo-xdp",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Beckman Coulter",
+   "instrument": "MoFlo XDP",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Beckman Coulter - MoFlo XDP.fcs",
+     "format": "fcs",
+     "bytes": 4046512,
+     "sha256": "bf5192b8fec52187527ed149121e102b9d55e5c3444f37885598e0a8ab729ffe",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Beckman%20Coulter%20-%20MoFlo%20XDP.fcs",
+     "cyt": "MoFlo XDP"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-dxp10",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Cytek",
+   "instrument": "DxP10",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Cytek DxP10.fcs",
+     "format": "fcs",
+     "bytes": 1214716,
+     "sha256": "a8c1ffe25bdcd0e4d1ff189c3a49f63c7d45cea52691bd1c21597655de3bff8b",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Cytek%20DxP10.fcs",
+     "cyt": "Cytek DxP10: nickname"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-nl-2000",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Cytek",
+   "instrument": "NL-2000",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Cytek NL-2000.fcs",
+     "format": "fcs",
+     "bytes": 2165920,
+     "sha256": "35730b54465a972545031fa7b5ea1f0d93631e26fbb3e1bf70151aedf8512ab0",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Cytek%20NL-2000.fcs",
+     "cyt": "Aurora"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-xp5",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Cytek",
+   "instrument": "xP5",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Cytek xP5.fcs",
+     "format": "fcs",
+     "bytes": 1043904,
+     "sha256": "dd6aaa9a034c40ab5f3a2ce1ea4c8eab7d00a053426917e07a09f8d8d76ca51a",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Cytek%20xP5.fcs",
+     "cyt": "Cytek xP5: NCSU CORE  xP5 Facscan"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-guava-muse",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Luminex Guava",
+   "instrument": "Guava Muse",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Guava Muse.fcs",
+     "format": "fcs",
+     "bytes": 8488938,
+     "sha256": "f9b0ca844ecee33c935a6c5e6a7d81c5afe155ce40f0ed663bc51f0d9c98f0e9",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Guava%20Muse.fcs",
+     "cyt": "Guava Muse, Viacount 1.8"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-guava",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Luminex Guava",
+   "instrument": "Guava",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Millipore - Guava.fcs",
+     "format": "fcs",
+     "bytes": 4599712,
+     "sha256": "ce7c2fb38d6502978177f0ec9d22b086f15cfd11c714b67063b1d8207c31179c",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Millipore%20-%20Guava.fcs",
+     "cyt": "Guava PCA(tm), CytoSoft 2.7"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-macsquant-analyzer",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Miltenyi Biotec",
+   "instrument": "MACSQuant Analyzer",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Miltenyi Biotec - MACSQuant Analyzer.fcs",
+     "format": "fcs",
+     "bytes": 2647943,
+     "sha256": "cdf1ee32d405562e9453e2e747c16dd9fc308762ac46a00d6dcbdc05aae7aa89",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Miltenyi%20Biotec%20-%20MACSQuant%20Analyzer.fcs",
+     "cyt": "MACSQuant"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-cyflow",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Sysmex Partec",
+   "instrument": "CyFlow",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Partec - CyFlow v2.9.fcs",
+     "format": "fcs",
+     "bytes": 586934,
+     "sha256": "f36e8958f51a13bc07ad9ff9f8daa7b5ae924a37cbb6232402972967c2d04eae",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Partec%20-%20CyFlow%20v2.9.fcs",
+     "cyt": "partec PAS"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-pas",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Sysmex Partec",
+   "instrument": "PAS",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Partec - PAS.FCS",
+     "format": "fcs",
+     "bytes": 543163,
+     "sha256": "9a144fbca83da8f6f6ba94324a18c944186381bee7e036e445f4148e87019310",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Partec%20-%20PAS.FCS",
+     "cyt": "partec PAS"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-s1400",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Stratedigm",
+   "instrument": "S1400",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "Stratedigm - S1400.fcs",
+     "format": "fcs",
+     "bytes": 787659,
+     "sha256": "c4ee3403ff55ddb6da79d6846be9f820499904d0c694998202a6218747168abc",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/Stratedigm%20-%20S1400.fcs",
+     "cyt": "1400-8"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-epics-system-ii",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Beckman Coulter",
+   "instrument": "EPICS System II",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "System II listmode with extra info in bits D10-D15.LMD",
+     "format": "lmd",
+     "bytes": 134144,
+     "sha256": "6b8967c69913ce42e320bce7a7005bc8923b72527a52cfb4b8a7dbd5b9c5c6fa",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/System%20II%20listmode%20with%20extra%20info%20in%20bits%20D10-D15.LMD",
+     "cyt": "XL A45273"
+    }
+   ]
+  },
+  {
+   "id": "cytoflow-eclipse",
+   "title": "cytoflow/cytoflow test data",
+   "vendor": "Sony iCyt",
+   "instrument": "Eclipse",
+   "licence": "GPL-2.0+",
+   "rights": "repository-licence",
+   "landing": "https://github.com/cytoflow/cytoflow/tree/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments",
+   "notes": "Reader-robustness set. Instrument names follow the source file names; compare the cyt field. The repository licence is the only licence statement.",
+   "files": [
+    {
+     "name": "iCyt - Eclipse.lmd",
+     "format": "lmd",
+     "bytes": 1393879,
+     "sha256": "adb8f97006f0dc5a79ca9c31a0fa48880aa14477efe071a8c98be5b70508a609",
+     "url": "https://raw.githubusercontent.com/cytoflow/cytoflow/c31a6f5dfcecb471aad6386c97c30ac6dc39c5e8/cytoflow/tests/data/instruments/iCyt%20-%20Eclipse.lmd",
+     "cyt": "Eclipse Analyzer"
+    }
+   ]
+  },
+  {
+   "id": "fcsparser-facscalibur-hts",
+   "title": "eyurtsev/fcsparser test data",
+   "vendor": "BD",
+   "instrument": "FACSCalibur HTS",
+   "licence": "MIT",
+   "rights": "repository-licence",
+   "landing": "https://github.com/eyurtsev/fcsparser/tree/da70aaa7ec92ff3bd9ce00aec4eea7c77ee8c096/fcsparser/tests/data/FlowCytometers",
+   "notes": "Parser edge cases. Instrument names follow the source paths; compare the cyt field.",
+   "files": [
+    {
+     "name": "Sample_Well_A02.fcs",
+     "format": "fcs",
+     "bytes": 601136,
+     "sha256": "bf3fb0140c63ca583a01ec5d6af46df1d00f2e2cd6151f5533ab13a7d7f34e27",
+     "url": "https://raw.githubusercontent.com/eyurtsev/fcsparser/da70aaa7ec92ff3bd9ce00aec4eea7c77ee8c096/fcsparser/tests/data/FlowCytometers/FACSCaliburHTS/Sample_Well_A02.fcs",
+     "cyt": "FACSCalibur"
+    }
+   ]
+  },
+  {
+   "id": "fcsparser-lsrfortessa",
+   "title": "eyurtsev/fcsparser test data",
+   "vendor": "BD",
+   "instrument": "LSRFortessa",
+   "licence": "MIT",
+   "rights": "repository-licence",
+   "landing": "https://github.com/eyurtsev/fcsparser/tree/da70aaa7ec92ff3bd9ce00aec4eea7c77ee8c096/fcsparser/tests/data/FlowCytometers",
+   "notes": "Parser edge cases. Instrument names follow the source paths; compare the cyt field.",
+   "files": [
+    {
+     "name": "FCS_3.0_Fortessa_PBS_Specimen_001_A1_A01.fcs",
+     "format": "fcs",
+     "bytes": 512210,
+     "sha256": "fa9011c86e8ad043ab623656646f329aea907e9655e20f94ade97eea4b9dc177",
+     "url": "https://raw.githubusercontent.com/eyurtsev/fcsparser/da70aaa7ec92ff3bd9ce00aec4eea7c77ee8c096/fcsparser/tests/data/FlowCytometers/Fortessa/FCS_3.0_Fortessa_PBS_Specimen_001_A1_A01.fcs",
+     "cyt": "LSRII"
+    }
+   ]
+  },
+  {
+   "id": "fcsparser-macsquant-fcs2-and-fcs3",
+   "title": "eyurtsev/fcsparser test data",
+   "vendor": "Miltenyi Biotec",
+   "instrument": "MACSQuant FCS2 and FCS3",
+   "licence": "MIT",
+   "rights": "repository-licence",
+   "landing": "https://github.com/eyurtsev/fcsparser/tree/da70aaa7ec92ff3bd9ce00aec4eea7c77ee8c096/fcsparser/tests/data/FlowCytometers",
+   "notes": "Parser edge cases. Instrument names follow the source paths; compare the cyt field.",
+   "files": [
+    {
+     "name": "EY_2013-07-19_PBS_FCS_2.0_Custom_Without_Add_Well_A1.001.fcs",
+     "format": "fcs",
+     "bytes": 643582,
+     "sha256": "28c442794bf920c72cb7c84cdca0e972d5cbace49727ddedde9d717c8b049128",
+     "url": "https://raw.githubusercontent.com/eyurtsev/fcsparser/da70aaa7ec92ff3bd9ce00aec4eea7c77ee8c096/fcsparser/tests/data/FlowCytometers/MiltenyiBiotec/FCS2.0/EY_2013-07-19_PBS_FCS_2.0_Custom_Without_Add_Well_A1.001.fcs",
+     "cyt": "MACSQuant"
+    },
+    {
+     "name": "SG_2014-09-26_Duplicate_Names.fcs",
+     "format": "fcs",
+     "bytes": 294908,
+     "sha256": "7ee7e214e54161ebea46aea860ef6c050dfdb1e093cd1d97684fbfd4bcb87cc4",
+     "url": "https://raw.githubusercontent.com/eyurtsev/fcsparser/da70aaa7ec92ff3bd9ce00aec4eea7c77ee8c096/fcsparser/tests/data/FlowCytometers/MiltenyiBiotec/FCS3.1/SG_2014-09-26_Duplicate_Names.fcs",
+     "cyt": "MACSQuant VYB,2.5.1345.9863"
+    }
+   ]
+  },
+  {
+   "id": "fcsparser-cyflow-cube-8",
+   "title": "eyurtsev/fcsparser test data",
+   "vendor": "Sysmex Partec",
+   "instrument": "CyFlow Cube 8",
+   "licence": "MIT",
+   "rights": "repository-licence",
+   "landing": "https://github.com/eyurtsev/fcsparser/tree/da70aaa7ec92ff3bd9ce00aec4eea7c77ee8c096/fcsparser/tests/data/FlowCytometers",
+   "notes": "Parser edge cases. Instrument names follow the source paths; compare the cyt field.",
+   "files": [
+    {
+     "name": "cyflow_cube_8.fcs",
+     "format": "fcs",
+     "bytes": 58393,
+     "sha256": "08b8ef7fc49d34c56543551cc4c16bbf50c85af49d89b3abbe40d6f6a5d6a8d9",
+     "url": "https://raw.githubusercontent.com/eyurtsev/fcsparser/da70aaa7ec92ff3bd9ce00aec4eea7c77ee8c096/fcsparser/tests/data/FlowCytometers/cyflow_cube_8/cyflow_cube_8.fcs",
+     "cyt": "Cube_15"
+    }
+   ]
+  },
+  {
+   "id": "fcsparser-malformed-files",
+   "title": "eyurtsev/fcsparser test data",
+   "vendor": "various",
+   "instrument": "malformed files",
+   "licence": "MIT",
+   "rights": "repository-licence",
+   "landing": "https://github.com/eyurtsev/fcsparser/tree/da70aaa7ec92ff3bd9ce00aec4eea7c77ee8c096/fcsparser/tests/data/FlowCytometers",
+   "notes": "Parser edge cases. Instrument names follow the source paths; compare the cyt field.",
+   "files": [
+    {
+     "name": "corrupted.fcs",
+     "format": "fcs",
+     "bytes": 10,
+     "sha256": "20f17232f1485cb999fb594671ab502d37ae44f88fc7eaeb5b3ffa6288c6c96d",
+     "url": "https://raw.githubusercontent.com/eyurtsev/fcsparser/da70aaa7ec92ff3bd9ce00aec4eea7c77ee8c096/fcsparser/tests/data/FlowCytometers/corrupted/corrupted.fcs",
+     "cyt": null
+    },
+    {
+     "name": "fcs1_cleaned.lmd",
+     "format": "lmd",
+     "bytes": 704367,
+     "sha256": "6250ffa9c5aca9da3c362297ed481a403594d109ce04f4e5e6504b9a70ed4493",
+     "url": "https://raw.githubusercontent.com/eyurtsev/fcsparser/da70aaa7ec92ff3bd9ce00aec4eea7c77ee8c096/fcsparser/tests/data/FlowCytometers/fake_bitmask_error/fcs1_cleaned.lmd",
+     "cyt": "Navios"
+    }
+   ]
+  },
+  {
+   "id": "flowio-edge-cases",
+   "title": "whitews/FlowIO test data",
+   "vendor": "Stratedigm, Bio-Rad, Beckman Coulter",
+   "instrument": "various",
+   "licence": "BSD-3-Clause",
+   "rights": "repository-licence",
+   "landing": "https://github.com/whitews/FlowIO/tree/83d28a22d42235c10d17afb017250ee208afed95/data/fcs_files",
+   "notes": "Offset discrepancies, variable-width integers, zero gain and an empty timestep.",
+   "files": [
+    {
+     "name": "coulter.lmd",
+     "format": "lmd",
+     "bytes": 944166,
+     "sha256": "3182e8522907b09e3d2ef4e50983502b86db52ea55aaf8528a10d6b408e3e46a",
+     "url": "https://raw.githubusercontent.com/whitews/FlowIO/83d28a22d42235c10d17afb017250ee208afed95/data/fcs_files/coulter.lmd",
+     "cyt": "Cytomics FC 500"
+    },
+    {
+     "name": "data_start_offset_discrepancy_example.fcs",
+     "format": "fcs",
+     "bytes": 6263,
+     "sha256": "414fdccae26a65996324261ab028fb1c762e448313ebcf6207894b4dc43eef47",
+     "url": "https://raw.githubusercontent.com/whitews/FlowIO/83d28a22d42235c10d17afb017250ee208afed95/data/fcs_files/data_start_offset_discrepancy_example.fcs",
+     "cyt": "S1400EXi"
+    },
+    {
+     "name": "data_stop_offset_discrepancy_example.fcs",
+     "format": "fcs",
+     "bytes": 6263,
+     "sha256": "49956b68a5131af1bba423a26fdaabd9fdf109b51d5f421a42971c09c920cc9d",
+     "url": "https://raw.githubusercontent.com/whitews/FlowIO/83d28a22d42235c10d17afb017250ee208afed95/data/fcs_files/data_stop_offset_discrepancy_example.fcs",
+     "cyt": "S1400EXi"
+    },
+    {
+     "name": "variable_int_example.fcs",
+     "format": "fcs",
+     "bytes": 6189,
+     "sha256": "88d2933d52686b061f36d8596e0826c9d2e75eb3d654d570f4ad3f1153f9beb2",
+     "url": "https://raw.githubusercontent.com/whitews/FlowIO/83d28a22d42235c10d17afb017250ee208afed95/data/fcs_files/variable_int_example.fcs",
+     "cyt": "S1400EXi"
+    },
+    {
+     "name": "M0_WM278_S1.fcs",
+     "format": "fcs",
+     "bytes": 13499572,
+     "sha256": "f9e528334b63fe2f879f06164159a0e1ef5daa0c6e4e253f03c92ad030d6822f",
+     "url": "https://raw.githubusercontent.com/whitews/FlowIO/83d28a22d42235c10d17afb017250ee208afed95/data/fcs_files/zero_gain/M0_WM278_S1.fcs",
+     "cyt": "S3"
+    },
+    {
+     "name": "Ki67-117 tube 1.LMD",
+     "format": "lmd",
+     "bytes": 14269601,
+     "sha256": "0f53e9ec7fbd15c7890680594615ef59206270bfa45d261f3afc68d04a9b8cab",
+     "url": "https://raw.githubusercontent.com/whitews/FlowIO/83d28a22d42235c10d17afb017250ee208afed95/data/fcs_files/empty_timestep/Ki67-117%20tube%201.LMD",
+     "cyt": "Navios"
+    }
+   ]
+  },
+  {
+   "id": "flowkit-8-colour",
+   "title": "whitews/FlowKit test data",
+   "vendor": "FlowJo",
+   "instrument": "LSR II",
+   "licence": "BSD-3-Clause",
+   "rights": "repository-licence",
+   "landing": "https://github.com/whitews/FlowKit/tree/f2159043b6a56e527d4baacf97490caf8354618e/data/8_color_data_set",
+   "notes": "WSP variants for one FCS set: boolean, ellipse, dotted names, ungated samples.",
+   "files": [
+    {
+     "name": "8_color_ICS.wsp",
+     "format": "wsp",
+     "bytes": 436096,
+     "sha256": "b2715caff97e3a2d6c44077d4e1801296c58c0c762ccb2111a802fcd4213d239",
+     "url": "https://raw.githubusercontent.com/whitews/FlowKit/f2159043b6a56e527d4baacf97490caf8354618e/data/8_color_data_set/8_color_ICS.wsp"
+    },
+    {
+     "name": "8_color_ICS_boolean_gate_testing.wsp",
+     "format": "wsp",
+     "bytes": 369836,
+     "sha256": "df22c6c62b60eaa0b0579b4cd942c8ca7f87ac7a15a45cf6fe9932b4502c22be",
+     "url": "https://raw.githubusercontent.com/whitews/FlowKit/f2159043b6a56e527d4baacf97490caf8354618e/data/8_color_data_set/8_color_ICS_boolean_gate_testing.wsp"
+    },
+    {
+     "name": "8_color_ICS_dot_gate_name.wsp",
+     "format": "wsp",
+     "bytes": 441204,
+     "sha256": "b1f2cadf5ba48a22a2006d85a540a666573b21975a5408b87c5404c2874dfc30",
+     "url": "https://raw.githubusercontent.com/whitews/FlowKit/f2159043b6a56e527d4baacf97490caf8354618e/data/8_color_data_set/8_color_ICS_dot_gate_name.wsp"
+    },
+    {
+     "name": "8_color_ICS_sample_without_gates.wsp",
+     "format": "wsp",
+     "bytes": 142440,
+     "sha256": "576f68067537c40e197496f7223702181f1657f01e8b9e8e27117a9424b298a2",
+     "url": "https://raw.githubusercontent.com/whitews/FlowKit/f2159043b6a56e527d4baacf97490caf8354618e/data/8_color_data_set/8_color_ICS_sample_without_gates.wsp"
+    },
+    {
+     "name": "8_color_ICS_simple.wsp",
+     "format": "wsp",
+     "bytes": 174084,
+     "sha256": "c617bdd3402347a60502fa78fd2f6d51c788c138d5574b12976663648108e471",
+     "url": "https://raw.githubusercontent.com/whitews/FlowKit/f2159043b6a56e527d4baacf97490caf8354618e/data/8_color_data_set/8_color_ICS_simple.wsp"
+    },
+    {
+     "name": "8_color_ICS_with_ellipse.wsp",
+     "format": "wsp",
+     "bytes": 458755,
+     "sha256": "fcaa2ff486ea15f2a8c06603c9bc8f67db6fc110fc12f9150dff3a54261b5b4a",
+     "url": "https://raw.githubusercontent.com/whitews/FlowKit/f2159043b6a56e527d4baacf97490caf8354618e/data/8_color_data_set/8_color_ICS_with_ellipse.wsp"
+    },
+    {
+     "name": "reused_quad_gate_with_child.wsp",
+     "format": "wsp",
+     "bytes": 79627,
+     "sha256": "6751de9c58d8a5e5bb612acf2cb669452a35832726944c07ac50339c80019d7a",
+     "url": "https://raw.githubusercontent.com/whitews/FlowKit/f2159043b6a56e527d4baacf97490caf8354618e/data/8_color_data_set/reused_quad_gate_with_child.wsp"
+    },
+    {
+     "name": "8_color_ICS.xml",
+     "format": "xml",
+     "bytes": 16313,
+     "sha256": "86a30d5db16c52292e1f7408211a73496720f9f3c6aefb2b734746d26dc23a21",
+     "url": "https://raw.githubusercontent.com/whitews/FlowKit/f2159043b6a56e527d4baacf97490caf8354618e/data/8_color_data_set/8_color_ICS.xml"
+    },
+    {
+     "name": "101_DEN084Y5_15_E01_008_clean.fcs",
+     "format": "fcs",
+     "bytes": 17412282,
+     "sha256": "55e2e1231e6a2b310856ef0722b59bb938277c446fe392f53dc007983ecead6d",
+     "url": "https://raw.githubusercontent.com/whitews/FlowKit/f2159043b6a56e527d4baacf97490caf8354618e/data/8_color_data_set/fcs_files/101_DEN084Y5_15_E01_008_clean.fcs",
+     "cyt": "LSRII"
+    },
+    {
+     "name": "101_DEN084Y5_15_E03_009_clean.fcs",
+     "format": "fcs",
+     "bytes": 17040102,
+     "sha256": "d089c36358716d8c9ec5efc8f3c56b21e318aaff9fa0e7dc515bf3eff54009da",
+     "url": "https://raw.githubusercontent.com/whitews/FlowKit/f2159043b6a56e527d4baacf97490caf8354618e/data/8_color_data_set/fcs_files/101_DEN084Y5_15_E03_009_clean.fcs",
+     "cyt": "LSRII"
+    },
+    {
+     "name": "101_DEN084Y5_15_E05_010_clean.fcs",
+     "format": "fcs",
+     "bytes": 17119362,
+     "sha256": "3eec1cb3f72477aa35a2ecf0d72361af2e4d502832228336a72464e8af9a563a",
+     "url": "https://raw.githubusercontent.com/whitews/FlowKit/f2159043b6a56e527d4baacf97490caf8354618e/data/8_color_data_set/fcs_files/101_DEN084Y5_15_E05_010_clean.fcs",
+     "cyt": "LSRII"
+    }
+   ]
+  },
+  {
+   "id": "workspace-flowjo-mac-xml",
+   "title": "RGLab/flowWorkspaceData test data",
+   "vendor": "FlowJo",
+   "instrument": "FlowJo Mac XML",
+   "licence": "GPL-2.0",
+   "rights": "repository-licence",
+   "landing": "https://github.com/RGLab/flowWorkspaceData/tree/cb0c7218b7259df031ba570621f2f3dca030a494/inst/extdata",
+   "notes": "FlowJo and FACSDiva XML with matching FCS. The FlowJo XML files are the nearest open stand-in for legacy Mac .jo.",
+   "files": [
+    {
+     "name": "manual.xml",
+     "format": "xml",
+     "bytes": 4512292,
+     "sha256": "b8533d6aedebb4c6f3f451810dd26c3645077128745c62871b28515bc2d12ef1",
+     "url": "https://raw.githubusercontent.com/RGLab/flowWorkspaceData/cb0c7218b7259df031ba570621f2f3dca030a494/inst/extdata/manual.xml"
+    },
+    {
+     "name": "A2004Analysis.xml",
+     "format": "xml",
+     "bytes": 803320,
+     "sha256": "d4fb29ddef19f38d5478b7b04f8539443d00c5192ad1bc6105af921b494cf79e",
+     "url": "https://raw.githubusercontent.com/RGLab/flowWorkspaceData/cb0c7218b7259df031ba570621f2f3dca030a494/inst/extdata/A2004Analysis.xml"
+    },
+    {
+     "name": "a2004_O1T2pb05i_A1_A01.fcs",
+     "format": "fcs",
+     "bytes": 5692355,
+     "sha256": "58270974f571ffa9871333bab1cc980a0de29e7310b1ce883550d32abb3d18d2",
+     "url": "https://raw.githubusercontent.com/RGLab/flowWorkspaceData/cb0c7218b7259df031ba570621f2f3dca030a494/inst/extdata/a2004_O1T2pb05i_A1_A01.fcs",
+     "cyt": "LSRII"
+    },
+    {
+     "name": "a2004_O1T2pb05i_A2_A02.fcs",
+     "format": "fcs",
+     "bytes": 4177210,
+     "sha256": "6c558b64a39d313565cc622c25fd335202b813df8a843f4b74c9eaa17396f195",
+     "url": "https://raw.githubusercontent.com/RGLab/flowWorkspaceData/cb0c7218b7259df031ba570621f2f3dca030a494/inst/extdata/a2004_O1T2pb05i_A2_A02.fcs",
+     "cyt": "LSRII"
+    }
+   ]
+  },
+  {
+   "id": "workspace-facsdiva-xml",
+   "title": "RGLab/flowWorkspaceData test data",
+   "vendor": "BD",
+   "instrument": "FACSDiva XML",
+   "licence": "GPL-2.0",
+   "rights": "repository-licence",
+   "landing": "https://github.com/RGLab/flowWorkspaceData/tree/cb0c7218b7259df031ba570621f2f3dca030a494/inst/extdata",
+   "notes": "FlowJo and FACSDiva XML with matching FCS. The FlowJo XML files are the nearest open stand-in for legacy Mac .jo.",
+   "files": [
+    {
+     "name": "PE_2.xml",
+     "format": "xml",
+     "bytes": 284665,
+     "sha256": "fe7fcd3b26f95623d91c24732c90c817eb1f474ea96549eeba4cdff03625ddc9",
+     "url": "https://raw.githubusercontent.com/RGLab/flowWorkspaceData/cb0c7218b7259df031ba570621f2f3dca030a494/inst/extdata/diva/PE_2.xml"
+    },
+    {
+     "name": "124500.fcs",
+     "format": "fcs",
+     "bytes": 1149611,
+     "sha256": "69c90eaeb68ecfe742ea970f4ddad9a2351895d4191e83604d2640c6c8baf4a4",
+     "url": "https://raw.githubusercontent.com/RGLab/flowWorkspaceData/cb0c7218b7259df031ba570621f2f3dca030a494/inst/extdata/diva/124500.fcs",
+     "cyt": "FACSCantoII"
+    }
+   ]
+  },
+  {
+   "id": "acs-cytobank-export",
+   "title": "RGLab/CytoML test data",
+   "vendor": "Cytobank",
+   "instrument": "not recorded",
+   "licence": "AGPL-3.0",
+   "rights": "repository-licence",
+   "landing": "https://github.com/RGLab/CytoML/tree/36d4df34f0ea6bcd04ba2fb32afaddb17bb14330/inst/extdata",
+   "notes": "Cytobank ACS: YAML + Gating-ML, and FCS members with no extension.",
+   "files": [
+    {
+     "name": "cytobank_experiment.acs",
+     "format": "acs",
+     "bytes": 4853324,
+     "sha256": "783f7967cd7d088940647b0ea78df884a8306cfc1d0e4d6b58a2d9a95168a148",
+     "url": "https://raw.githubusercontent.com/RGLab/CytoML/36d4df34f0ea6bcd04ba2fb32afaddb17bb14330/inst/extdata/cytobank_experiment.acs"
+    }
+   ]
+  },
+  {
+   "id": "fcs-legacy-001",
+   "title": "RGLab/flowCore test data",
+   "vendor": "BD",
+   "instrument": "FACSCalibur",
+   "licence": "Artistic-2.0",
+   "rights": "repository-licence",
+   "landing": "https://github.com/RGLab/flowCore/tree/4935c7bf318697b3128ee50dae81018a6b246ab8/inst/extdata/compdata/data",
+   "notes": "Legacy FCS named .001, as older CellQuest wrote it.",
+   "files": [
+    {
+     "name": "060909.001",
+     "format": "fcs",
+     "bytes": 141792,
+     "sha256": "a1f8d1fe481a9256a1b3cbd04743aa064a046274eb272a5a52e6cf77e40016eb",
+     "url": "https://raw.githubusercontent.com/RGLab/flowCore/4935c7bf318697b3128ee50dae81018a6b246ab8/inst/extdata/compdata/data/060909.001",
+     "cyt": "FACSCalibur"
+    }
+   ]
+  },
+  {
+   "id": "acs-isac-official",
+   "title": "ISAC Archival Cytometry Standard Example01",
+   "vendor": "ISAC",
+   "instrument": "not recorded",
+   "licence": "LGPL-2.0",
+   "rights": "repository-licence",
+   "landing": "https://sourceforge.net/projects/flowcyt/files/Archival%20Cytometry%20Standard/Examples/",
+   "notes": "Reference ACS from the standard's authors: original and preprocessed FCS, Gating-ML and CSV results in folders, no FlowJo workspace.",
+   "files": [
+    {
+     "name": "Example01.acs",
+     "format": "acs",
+     "bytes": 57283235,
+     "sha256": "8847bf80aa8eb41ede9f8d09636caf5aabc18370462a98a2a0cdfd95301a7535",
+     "md5": "b6b1fbf418a852e8ac53dc68e066f29d",
+     "url": "https://downloads.sourceforge.net/project/flowcyt/Archival%20Cytometry%20Standard/Examples/Example01.acs"
+    }
+   ]
+  },
+  {
+   "id": "jo-flowjo-mac-7",
+   "title": "S7 File -",
+   "vendor": "FlowJo",
+   "instrument": "FlowJo for Mac",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.1371/journal.pone.0248290.s006",
+   "landing": "https://figshare.com/articles/dataset/_/14358115",
+   "notes": "Legacy binary .jo (signature 'FlowJo' + NUL). Companion FCS not in the record.",
+   "files": [
+    {
+     "name": "pone.0248290.s006.jo",
+     "format": "jo",
+     "bytes": 121459,
+     "md5": "1b87a4d657df902c7672e087515b92e5",
+     "url": "https://ndownloader.figshare.com/files/27410566"
+    }
+   ]
+  },
+  {
+   "id": "jo-flowjo-mac-6",
+   "title": "S6 File -",
+   "vendor": "FlowJo",
+   "instrument": "FlowJo for Mac",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.1371/journal.pone.0248290.s005",
+   "landing": "https://figshare.com/articles/dataset/_/14358112",
+   "notes": "Smallest .jo found; same paper as jo-flowjo-mac-7.",
+   "files": [
+    {
+     "name": "pone.0248290.s005.jo",
+     "format": "jo",
+     "bytes": 52040,
+     "md5": "41adbe00eca5bda6b1637c6af6ae52fc",
+     "url": "https://ndownloader.figshare.com/files/27410563"
+    }
+   ]
+  },
+  {
+   "id": "jo-flowjo-mac-with-fcs",
+   "title": "SOX2 and PI3K Cooperate to Induce and Stabilize a Squamous-Committed Stem Cell Injury State during Lung Squamous Cell Carcinoma Pathogenesis",
+   "vendor": "FlowJo",
+   "instrument": "BD FACSCanto II",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.1371/journal.pbio.1002581",
+   "landing": "https://figshare.com/articles/dataset/_/4256378",
+   "notes": "Complete legacy case: the .jo embeds the GUIDs and $FIL names of exactly these two FCS files (S3 = Specimen_001_uninf_CD44_APC.fcs, S4 = Specimen_001_uninf.fcs). Match by GUID, because the deposit renamed them.",
+   "files": [
+    {
+     "name": "S5 Data.jo",
+     "format": "jo",
+     "bytes": 92598,
+     "md5": "f65bf92d85e113bd8283519307d49bf2",
+     "url": "https://ndownloader.figshare.com/files/6937688"
+    },
+    {
+     "name": "S3 Data.fcs",
+     "format": "fcs",
+     "bytes": 4002208,
+     "md5": "9e11a50da80e2171d34f71cf267a3c35",
+     "url": "https://ndownloader.figshare.com/files/6937673",
+     "cyt": "FACSCantoII"
+    },
+    {
+     "name": "S4 Data.fcs",
+     "format": "fcs",
+     "bytes": 2509391,
+     "md5": "3bf8e8628254e21866b4506f51ca3747",
+     "url": "https://ndownloader.figshare.com/files/6937682",
+     "cyt": "FACSCantoII"
+    }
+   ]
+  },
+  {
+   "id": "jo-flowjo-mac-large",
+   "title": "B cell flow cytometry data (FlowJo + FCS files) from the NIH/CHI influenza vaccination study",
+   "vendor": "FlowJo",
+   "instrument": "not recorded",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.35092/yhjc.11530218.v1",
+   "landing": "https://figshare.com/articles/dataset/_/11530218",
+   "notes": "5.6 MB .jo naming several hundred FCS files. They are in the same record as three ZIPs, 6.4 GB in total, not listed here.",
+   "files": [
+    {
+     "name": "Flu_vaccination_flow_B2.jo",
+     "format": "jo",
+     "bytes": 5605188,
+     "md5": "f382ca32ecc27d314b1abc80cf0cb784",
+     "url": "https://ndownloader.figshare.com/files/20706714"
+    }
+   ]
+  },
+  {
+   "id": "acs-cytpix-small",
+   "title": "6 hrs heat duration",
+   "vendor": "Thermo Fisher",
+   "instrument": "Attune CytPix",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.28891280.v1",
+   "landing": "https://figshare.com/articles/dataset/_/28891280",
+   "notes": "Imaging ACS of bacteria: 8 and 100 images, no masks. The best starting point for image support.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.28891280.v1",
+   "files": [
+    {
+     "name": "24-07-02 Day0 -- Epoch.plate0_Experiment_10^-2 dilution_H11.acs",
+     "format": "acs",
+     "bytes": 923004,
+     "md5": "1b70fd8cb96afa1d351a1f10e702daa7",
+     "url": "https://ndownloader.figshare.com/files/54050633"
+    },
+    {
+     "name": "24-07-02 Day1 -- Epoch.plate1_Experiment_10^-2 dilution_G11.acs",
+     "format": "acs",
+     "bytes": 8469172,
+     "md5": "1c4be0dcd38bae5d5a82077093e432e1",
+     "url": "https://ndownloader.figshare.com/files/54050957"
+    }
+   ]
+  },
+  {
+   "id": "acs-cytpix-edge-cases",
+   "title": "Autofluorescence of PVAT preadipocytes",
+   "vendor": "Thermo Fisher",
+   "instrument": "Attune CytPix",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.32374152.v1",
+   "landing": "https://figshare.com/articles/dataset/_/32374152",
+   "notes": "First: 1 image, 6 events. Second: 376 events flagged as imaged but only 368 images present (394 to 401 missing), masks named .masks.zip, capture settings XML.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.32374152.v1",
+   "files": [
+    {
+     "name": "Autofluorescence_Rat1_051525_Group_scWAT1.acs",
+     "format": "acs",
+     "bytes": 150714,
+     "md5": "eb11d2f430d7af9615a37cb1cc38528b",
+     "url": "https://ndownloader.figshare.com/files/64843350"
+    },
+    {
+     "name": "Autofluorescence_Rats.2.and.3.0519.2025_Group_SC2.acs",
+     "format": "acs",
+     "bytes": 46475080,
+     "md5": "580be4c3f7b95a3e994274fe58d31eaf",
+     "url": "https://ndownloader.figshare.com/files/64843353"
+    }
+   ]
+  },
+  {
+   "id": "xit-cytoflex-s-with-fcs",
+   "title": "Exosome modulation of macrophage polarization promotes esophageal squamous carcinoma progression",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX S",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.29897588.v1",
+   "landing": "https://figshare.com/articles/dataset/_/29897588",
+   "notes": "Two XIT experiments with one of their FCS files.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.29897588.v1",
+   "files": [
+    {
+     "name": "Exp_20250403_1.xit",
+     "format": "xit",
+     "bytes": 99614,
+     "md5": "f17b982d5ba3cc87fa527cc45ff38f7a",
+     "url": "https://ndownloader.figshare.com/files/57143345"
+    },
+    {
+     "name": "Exp_20250321_1.xit",
+     "format": "xit",
+     "bytes": 113496,
+     "md5": "f10f676f8a2e34a0da7b3be1efe7ec21",
+     "url": "https://ndownloader.figshare.com/files/57143399"
+    },
+    {
+     "name": "Blank.fcs",
+     "format": "fcs",
+     "bytes": 1290696,
+     "md5": "7495f25fe0c4a58e0167e9dff945d9d3",
+     "url": "https://ndownloader.figshare.com/files/57143363",
+     "cyt": "CytoFLEX S"
+    }
+   ]
+  },
+  {
+   "id": "xit-cytoflex-apoptosis",
+   "title": "Flow cytometry data",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.28557578.v2",
+   "landing": "https://figshare.com/articles/dataset/_/28557578",
+   "notes": "XIT with FCS and the CytExpert summary XML.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.28557578.v2",
+   "files": [
+    {
+     "name": "APOPTOSIS.xit",
+     "format": "xit",
+     "bytes": 93133,
+     "md5": "327275a9cd8a33a495bf7414109d557e",
+     "url": "https://ndownloader.figshare.com/files/52861943"
+    },
+    {
+     "name": "Blank-1.fcs",
+     "format": "fcs",
+     "bytes": 1081608,
+     "md5": "e5e002d6bc22a171356351a470a58616",
+     "url": "https://ndownloader.figshare.com/files/52861946",
+     "cyt": "CytoFLEX"
+    },
+    {
+     "name": "Blank-2.fcs",
+     "format": "fcs",
+     "bytes": 999624,
+     "md5": "81b232c511a69248b4451007d48a4030",
+     "url": "https://ndownloader.figshare.com/files/52861952",
+     "cyt": "CytoFLEX"
+    },
+    {
+     "name": "ExpSummaryForAPI.xml",
+     "format": "xml",
+     "bytes": 1193,
+     "md5": "c5553f3672f3e4ef6b4639e5660dcd93",
+     "url": "https://ndownloader.figshare.com/files/52861949"
+    }
+   ]
+  },
+  {
+   "id": "mqd-macsquant-v3",
+   "title": "Subpopulation Analysis of Large and Small Peritoneal Macrophages",
+   "vendor": "Miltenyi Biotec",
+   "instrument": "MACSQuant Analyzer 10",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.35271745.v1",
+   "landing": "https://figshare.com/articles/dataset/_/35271745",
+   "notes": "MQD3.1 written by MACSQuantify 3.0.2, the newest build found.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.35271745.v1",
+   "files": [
+    {
+     "name": "BL2026-07-281-2233331.0011.mqd",
+     "format": "mqd",
+     "bytes": 399906,
+     "md5": "8c0b2fa07f5db81349ee1a0c13df4870",
+     "url": "https://ndownloader.figshare.com/files/72423790",
+     "cyt": "MACSQuant Analyzer 10,3.0.2+0.ga58d48e37f"
+    },
+    {
+     "name": "BL2026-08-04A1-1-23312.0020.mqd",
+     "format": "mqd",
+     "bytes": 428948,
+     "md5": "c092dadddd7892ac82ae230792f97a75",
+     "url": "https://ndownloader.figshare.com/files/72423739",
+     "cyt": "MACSQuant Analyzer 10,3.0.2+0.ga58d48e37f"
+    }
+   ]
+  },
+  {
+   "id": "fcs-macsquant-tyto",
+   "title": "MACSQuant Tyto run reports, fcs files, raw data",
+   "vendor": "Miltenyi Biotec",
+   "instrument": "MACSQuant Tyto",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.28398203.v3",
+   "landing": "https://figshare.com/articles/dataset/_/28398203",
+   "notes": "FCS3.1 with a segment offset of 0 in the header, so offsets must come from TEXT.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.28398203.v3",
+   "files": [
+    {
+     "name": "adm2024-06-26_1x2500_platelets_cd61pe_sort.004.fcs",
+     "format": "fcs",
+     "bytes": 1944911,
+     "md5": "3f8805cf074b5824f98ed6377410c506",
+     "url": "https://ndownloader.figshare.com/files/60129500",
+     "cyt": "MACSQuant Tyto,1.1.1.0"
+    }
+   ]
+  },
+  {
+   "id": "c6-accuri-small",
+   "title": "Primary data for \"Long-term engraftment and maturation of autologous iPSC-derived cardiomyocytes in two rhesus macaques\"",
+   "vendor": "BD",
+   "instrument": "Accuri C6 (CFlow)",
+   "licence": "Public-Domain",
+   "rights": "open-data-licence",
+   "doi": "10.25444/nhlbi.26543665.v1",
+   "landing": "https://figshare.com/articles/dataset/_/26543665",
+   "notes": "Smaller CFlow workspace.",
+   "files": [
+    {
+     "name": "Fig S1D_2024-02-23 rhiPSC-CM - SSEA4, CD90, CD105.c6",
+     "format": "c6",
+     "bytes": 4437315,
+     "md5": "df00a9500ad92a0418447d2519de787f",
+     "url": "https://ndownloader.figshare.com/files/49614987"
+    }
+   ]
+  },
+  {
+   "id": "fcs-nanofcm",
+   "title": "Characterization of nanoparticles and fluorescent recombinant extracellular vesicles with three high-sensitivity flow cytometers. Lozano-Andrés et al. Flow cytometry files",
+   "vendor": "NanoFCM",
+   "instrument": "Flow NanoAnalyzer",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.32323827.v1",
+   "landing": "https://figshare.com/articles/dataset/_/32323827",
+   "notes": "Nanoparticle cytometry.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.32323827.v1",
+   "files": [
+    {
+     "name": "2019-11-17  BC08042019NF 021                   15.fcs",
+     "format": "fcs",
+     "bytes": 53817,
+     "md5": "29b102f023cb4d1f37f075c2f3e30762",
+     "url": "https://ndownloader.figshare.com/files/64699689",
+     "cyt": "Flow NanoAnalyzer"
+    }
+   ]
+  },
+  {
+   "id": "fcs-sony-id7000",
+   "title": "35-color full spectrum flowcytometry panel for immunophenotyping of murine cancer models",
+   "vendor": "Sony",
+   "instrument": "ID7000",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.28748966.v3",
+   "landing": "https://figshare.com/articles/dataset/_/28748966",
+   "notes": "Spectral, FCS3.1.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.28748966.v3",
+   "files": [
+    {
+     "name": "4T1 Spleen_Full stain.fcs",
+     "format": "fcs",
+     "bytes": 53418852,
+     "md5": "f91ef358803b54448ab82ec3a9232b47",
+     "url": "https://ndownloader.figshare.com/files/63967953",
+     "cyt": "LE-ID7000E"
+    }
+   ]
+  },
+  {
+   "id": "fcs-cytoflex-s-blank",
+   "title": "Flow cytometry data from uOttawa Flow Cytometry & Virometry Core Facility Aurora, CytoFLEX S, SH800, and LSR Fortessa",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX S",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.30584678.v1",
+   "landing": "https://figshare.com/articles/dataset/_/30584678",
+   "notes": "Water blank: a nearly empty file.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.30584678.v1",
+   "files": [
+    {
+     "name": "H2O.fcs",
+     "format": "fcs",
+     "bytes": 12632,
+     "md5": "329ddc551ee0ab89d70a6be97348cb33",
+     "url": "https://ndownloader.figshare.com/files/59449742",
+     "cyt": "CytoFLEX S"
+    }
+   ]
+  },
+  {
+   "id": "spectroflo-experiment",
+   "title": "Arno and Aurora data",
+   "vendor": "Cytek",
+   "instrument": "Aurora (SpectroFlo)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.30066703.v3",
+   "landing": "https://figshare.com/articles/dataset/_/30066703",
+   "notes": "SpectroFlo experiment, assay settings and worksheets.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.30066703.v3",
+   "files": [
+    {
+     "name": "DC1600_Telford_Aurora_analyzer_Option_25.Expt",
+     "format": "expt",
+     "bytes": 431996,
+     "md5": "bcd2193ea622f5d92c40f4ad1dd8cc79",
+     "url": "https://ndownloader.figshare.com/files/57697228"
+    },
+    {
+     "name": "CytekAssaySetting@ForExperiment.UST",
+     "format": "ust",
+     "bytes": 20898,
+     "md5": "57259865f31f0ba4cabf0d49e0ed96cd",
+     "url": "https://ndownloader.figshare.com/files/57697222"
+    },
+    {
+     "name": "Default Raw Worksheet.WTML",
+     "format": "wtml",
+     "bytes": 214651,
+     "md5": "c596ba44a53a58769bc993590a4938ed",
+     "url": "https://ndownloader.figshare.com/files/57697225"
+    },
+    {
+     "name": "Default Unmixed Worksheet.WTML",
+     "format": "wtml",
+     "bytes": 41060,
+     "md5": "1847322232f3461624d4ada6d7bd9bfd",
+     "url": "https://ndownloader.figshare.com/files/57697231"
+    }
+   ]
+  },
+  {
+   "id": "fcs-bd-influx",
+   "title": "Characterization of nanoparticles and fluorescent recombinant extracellular vesicles with three high-sensitivity flow cytometers. Lozano-Andrés et al. Flow cytometry files",
+   "vendor": "BD",
+   "instrument": "Influx",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.32323827.v1",
+   "landing": "https://figshare.com/articles/dataset/_/32323827",
+   "notes": "Small Influx file from a cross-platform nanoparticle study.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.32323827.v1",
+   "files": [
+    {
+     "name": "BC11042019IF_010.fcs",
+     "format": "fcs",
+     "bytes": 122098,
+     "md5": "26db4bd4a9bede7e12ccbf8b2f5a41e4",
+     "url": "https://ndownloader.figshare.com/files/64699716",
+     "cyt": "BD Influx System (USB)"
+    }
+   ]
+  },
+  {
+   "id": "events-1m-gallios",
+   "title": "The skin commensal yeast Malassezia triggers a Th17-response that coordinates anti-fungal immunity and exacerbates skin inflammation",
+   "vendor": "Beckman Coulter",
+   "instrument": "Gallios (Kaluza export)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.2577503",
+   "landing": "https://zenodo.org/records/2577503",
+   "notes": "Large single file, tier 1. Integer data.",
+   "files": [
+    {
+     "name": "FigS3D_FACS_IL17 ICS M pachyd_d2_exp51_vehicle 1-2018-09-07-175005-13.fcs",
+     "format": "fcs",
+     "bytes": 72014268,
+     "md5": "30be42ae8f568549b0ed0360b0d07bf4",
+     "url": "https://zenodo.org/records/2577503/files/FigS3D_FACS_IL17%20ICS%20M%20pachyd_d2_exp51_vehicle%201-2018-09-07-175005-13.fcs?download=1",
+     "cyt": "Gallios (Kaluza)",
+     "events": 1500000
+    }
+   ]
+  },
+  {
+   "id": "events-2m-cytoflex",
+   "title": "Flow cytometry data of \"The impact of storage on extracellular vesicles: a systematic study\" experiments",
+   "vendor": "Beckman Coulter",
+   "instrument": "CytoFLEX S",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.5257247",
+   "landing": "https://zenodo.org/records/5257247",
+   "notes": "Large single file, tier 2. Float data, so memory can be compared with the integer tier.",
+   "files": [
+    {
+     "name": "Fresh_WT EVs NC 1to200_2.fcs",
+     "format": "fcs",
+     "bytes": 104208192,
+     "md5": "cf395684ed9109508a3fad5a8986af81",
+     "url": "https://zenodo.org/records/5257247/files/Fresh_WT%20EVs%20NC%201to200_2.fcs?download=1",
+     "cyt": "CytoFLEX S",
+     "events": 1860736
+    }
+   ]
+  },
+  {
+   "id": "events-10m-canto",
+   "title": "mTORC1 in thymic epithelial cells is critical for thymopoiesis, T-cell generation, and temporal control of gdT17 development and TCRg/d recombination",
+   "vendor": "BD",
+   "instrument": "FACSCanto II",
+   "licence": "CC0-1.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.34843",
+   "landing": "https://zenodo.org/records/34843",
+   "notes": "Large single file, tier 3. Only 10 parameters: many events at moderate size.",
+   "files": [
+    {
+     "name": "Fig_1a_10w.fcs",
+     "format": "fcs",
+     "bytes": 382943167,
+     "md5": "7f50a8a65244cf39ea0ae74ac3a5ceaa",
+     "url": "https://zenodo.org/records/34843/files/Fig_1a_10w.fcs?download=1",
+     "cyt": "FACSCantoII",
+     "events": 9573509
+    }
+   ]
+  },
+  {
+   "id": "events-13m-lsrii",
+   "title": "Data from: Illuminating T cell-dendritic cell interactions in vivo by FlAsHing antigens",
+   "vendor": "BD",
+   "instrument": "LSR II",
+   "licence": "CC0-1.0",
+   "rights": "open-data-licence",
+   "doi": "10.5061/dryad.v15dv4239",
+   "landing": "https://zenodo.org/records/10477219",
+   "notes": "Large single file, tier 4. Largest direct instrument recording found.",
+   "files": [
+    {
+     "name": "OTII_in_vivo_Day_1_030818_Tube_005_015.fcs",
+     "format": "fcs",
+     "bytes": 841288910,
+     "md5": "d105d119965fe8297528964764095208",
+     "url": "https://zenodo.org/records/10477219/files/OTII_in_vivo_Day_1_030818_Tube_005_015.fcs?download=1",
+     "cyt": "LSRII",
+     "events": 13145065
+    }
+   ]
+  },
+  {
+   "id": "events-20m-aurora",
+   "title": "ggfromBelgium/FCS_Automated_Clustering: v1.0.0 — Initial release",
+   "vendor": "Cytek",
+   "instrument": "Aurora",
+   "licence": "MIT",
+   "rights": "repository-licence",
+   "doi": "10.5281/zenodo.22893791",
+   "landing": "https://zenodo.org/records/22893791",
+   "notes": "Large single file, tier 5: most events found. Merged from several samples by analysis software, just under 2 GiB. MIT licence covers the release that contains it.",
+   "files": [
+    {
+     "name": "lymphoid_young_SLE_old_SLE.fcs",
+     "format": "fcs",
+     "bytes": 2063784787,
+     "md5": "028338ca2e55fed2747c6d40db2d5567",
+     "url": "https://zenodo.org/records/22893791/files/lymphoid_young_SLE_old_SLE.fcs?download=1",
+     "cyt": "Aurora",
+     "events": 19844008
+    }
+   ]
+  },
+  {
+   "id": "fcs-over-2gib-data",
+   "title": "Imaging cytometry data supporting Cleanet manuscript",
+   "vendor": "Cytek Amnis",
+   "instrument": "ImageStream",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.15726118",
+   "landing": "https://zenodo.org/records/15726118",
+   "notes": "Event data alone is 2,170,168,288 bytes, above the signed 32-bit limit of 2,147,483,647. Also 433 parameters. Tests 64-bit offsets, single-buffer limits and very wide files.",
+   "files": [
+    {
+     "name": "AML BM 2.fcs",
+     "format": "fcs",
+     "bytes": 2171182583,
+     "md5": "88ab498c77b4ada2bdecfc802f2e8574",
+     "url": "https://zenodo.org/records/15726118/files/AML%20BM%202.fcs?download=1",
+     "cyt": null,
+     "events": 1252984
+    }
+   ]
+  },
+  {
+   "id": "fcs-cytof-trailing-data",
+   "title": "Cytof Hum mice experiment May 2026 Black and Yellow MDA23 cells NSG-SGM3 - CIRM #1553",
+   "vendor": "Standard BioTools",
+   "instrument": "CyTOF (software 7.1.16401)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.25395590",
+   "landing": "https://zenodo.org/records/25395590",
+   "notes": "Event data ends at 783 MB of a 2.39 GB file. About 1.6 GB of vendor data follows, starting with an XML block, and no FCS keyword declares it. Read by offsets, never to end of file.",
+   "files": [
+    {
+     "name": "M_Y30_SP_01_1.fcs",
+     "format": "fcs",
+     "bytes": 2390918377,
+     "md5": "5cee56c8c1e91c0414ae1d659b36a5ae",
+     "url": "https://zenodo.org/records/25395590/files/M_Y30_SP_01_1.fcs?download=1",
+     "cyt": "DVSSCIENCES-FLUIDIGM-CYTOF-7.1.16401",
+     "events": 2965352
+    }
+   ]
+  },
+  {
+   "id": "ncf-novoexpress",
+   "title": "Flow cytometry data and image data -Efficacy, safety and single-cell analysis of neoadjuvant immunochemotherapy in locally advanced oral squamous cell carcinoma: a phase II trial",
+   "vendor": "Agilent",
+   "instrument": "NovoCyte (NovoExpress)",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.14993113",
+   "landing": "https://zenodo.org/records/14993113",
+   "notes": "Native NovoExpress experiment: a SQLite 3 database. Only 1.5 GB or larger examples found.",
+   "files": [
+    {
+     "name": "Fig 9f,h,j.ncf",
+     "format": "ncf",
+     "bytes": 1468448768,
+     "md5": "63205f4c18c9ec03dbe47d2d6d864a91",
+     "url": "https://zenodo.org/records/14993113/files/Fig%209f%2Ch%2Cj.ncf?download=1"
+    }
+   ]
+  },
+  {
+   "id": "nfa-nanofcm-native",
+   "title": "Figure 3 dataset",
+   "vendor": "NanoFCM",
+   "instrument": "Flow NanoAnalyzer",
+   "licence": "CC-BY-SA-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.14270559",
+   "landing": "https://zenodo.org/records/14270559",
+   "notes": "Native NanoFCM: FCS-like keywords under an FNA1.1 signature, 4 x 600,000 floats. Identical shape in a blank and a sample suggests a raw detector trace, not events. ShareAlike licence.",
+   "files": [
+    {
+     "name": "DPBS blank.nfa",
+     "format": "nfa",
+     "bytes": 9600740,
+     "md5": "6ee2ee381ea2b86e07f57acb4a29e611",
+     "url": "https://zenodo.org/records/14270559/files/DPBS%20blank.nfa?download=1"
+    },
+    {
+     "name": "2d 1.0 HCMV 10-fold dilution.nfa",
+     "format": "nfa",
+     "bytes": 9600740,
+     "md5": "d90e20b82dbdbcaa7a1937612a2535e6",
+     "url": "https://zenodo.org/records/14270559/files/2d%201.0%20HCMV%2010-fold%20dilution.nfa?download=1"
+    }
+   ]
+  },
+  {
+   "id": "mfl-modfit-with-fcs",
+   "title": "Cyprinid herpesvirus 3 was not replicate in EPC cells but mediated cell cycle arrest in the S phase",
+   "vendor": "Verity ModFit",
+   "instrument": "CytoFLEX",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.5281/zenodo.17471786",
+   "landing": "https://zenodo.org/records/17471786",
+   "notes": "ModFit cell-cycle documents for 1.fcs and 2.fcs in xit-cytexpert-with-fcs: one experiment in three formats.",
+   "files": [
+    {
+     "name": "1_fcs.mfl",
+     "format": "mfl",
+     "bytes": 210707,
+     "md5": "e2e4909740915c4313b48a48ad7d0fc4",
+     "url": "https://zenodo.org/records/17471786/files/1_fcs.mfl?download=1"
+    },
+    {
+     "name": "2_fcs.mfl",
+     "format": "mfl",
+     "bytes": 210577,
+     "md5": "fc08be390345d463e58fa3f51ea0cc53",
+     "url": "https://zenodo.org/records/17471786/files/2_fcs.mfl?download=1"
+    }
+   ]
+  },
+  {
+   "id": "fey-fcs-express",
+   "title": "6 hrs heat duration",
+   "vendor": "De Novo FCS Express",
+   "instrument": "Attune CytPix",
+   "licence": "CC-BY-4.0",
+   "rights": "open-data-licence",
+   "doi": "10.6084/m9.figshare.28891280.v1",
+   "landing": "https://figshare.com/articles/dataset/_/28891280",
+   "notes": "FCS Express layouts from the same deposit as acs-cytpix-small. A ZIP whose entries are encrypted, so recognising it and giving a clear message may be all that is possible.",
+   "licenceEvidence": "https://api.datacite.org/dois/10.6084/m9.figshare.28891280.v1",
+   "files": [
+    {
+     "name": "2July24--Day0.fey",
+     "format": "fey",
+     "bytes": 48036,
+     "md5": "e7339f0cf33af164e559072bfc353c53",
+     "url": "https://ndownloader.figshare.com/files/54050606"
+    },
+    {
+     "name": "2July24--Day2.fey",
+     "format": "fey",
+     "bytes": 49874,
+     "md5": "60b8f6cc39b24536c9b6271cb17bc3b6",
+     "url": "https://ndownloader.figshare.com/files/54050612"
+    }
+   ]
+  }
+ ]
+}

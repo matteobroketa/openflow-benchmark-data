@@ -16,6 +16,15 @@ SYNTHETIC_PATH = "backend/fcs-fast/fixtures/export_test.fcs"
 SYNTHETIC_SHA256 = "df3ff3866b7801a67db688c4f1cdb96c630037b0950e00207111d337d69cb380"
 
 
+# Vendor containers that hold raw events or per-event images without an .fcs name.
+RAW_VENDOR = re.compile(r"\.(?:lmd|mqd|acs|c6|rif|cif|daf|xit|xitc|nfa|ncf)$", re.I)
+
+
+def reject_vendor_raw(name, header):
+    if RAW_VENDOR.search(name) or header.startswith(b"MQD"):
+        raise ValueError(f"Raw vendor cytometry data cannot be committed or released: {name}")
+
+
 def inspect(name, stream, *, depth=0):
     if depth > 4:
         raise ValueError(f"Archive nesting exceeds audit limit: {name}")
@@ -23,6 +32,7 @@ def inspect(name, stream, *, depth=0):
         raise ValueError(f"FCS data cannot be committed or released: {name}")
     start = stream.read(6)
     stream.seek(0)
+    reject_vendor_raw(name, start)
     if re.match(rb"FCS\d\.\d", start):
         raise ValueError(f"Disguised FCS content cannot be committed or released: {name}")
     if name.lower().endswith((".7z", ".rar", ".xz", ".bz2", ".zst")) or start.startswith((b"7z\xbc\xaf\x27\x1c", b"Rar!")):
@@ -36,6 +46,7 @@ def inspect(name, stream, *, depth=0):
                     raise ValueError(f"Unsafe archive entry: {name}/{entry.filename}")
                 with archive.open(entry) as member:
                     header = member.read(6)
+                    reject_vendor_raw(f"{name}/{entry.filename}", header)
                     if re.search(r"\.fcs$", entry.filename, re.I) or re.match(rb"FCS\d\.\d", header):
                         raise ValueError(f"FCS inside archive cannot be committed or released: {name}/{entry.filename}")
                     if header.startswith((b"PK", b"\x1f\x8b")) or entry.filename.lower().endswith((".zip", ".tar", ".tgz", ".tar.gz")):
@@ -50,6 +61,7 @@ def inspect(name, stream, *, depth=0):
                 if entry.isfile():
                     with archive.extractfile(entry) as member:
                         header = member.read(6)
+                        reject_vendor_raw(f"{name}/{entry.name}", header)
                         if re.search(r"\.fcs$", entry.name, re.I) or re.match(rb"FCS\d\.\d", header):
                             raise ValueError(f"FCS inside archive cannot be committed or released: {name}/{entry.name}")
                         if header.startswith((b"PK", b"\x1f\x8b")) or entry.name.lower().endswith((".zip", ".tar", ".tgz", ".tar.gz")):
